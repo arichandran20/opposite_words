@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [25de1e0] - 2026-12-24 15:20:12 IST
+
+- **Progression**: `35c21f3` --> `e95ac46` --> `25de1e0`
+- **Old Commit Hash**: `35c21f3` (changelog commit: `e95ac46`)
+- **New Commit Hash**: `25de1e0`
+- **Timestamp (IST)**: `2026-12-24 15:20:12 IST`
+- **Commit Message**: `feat: add multiple-choice opposite words quiz`
+
+### Progression Summary
+Built the 10-question multiple-choice QuizScreen selecting the exact antonym from OppositePair.opposite with 4 lettered options (A-D), one question at a time, linear progress bar, running score, selection highlighting, submission locking to prevent multiple taps, immediate Correct/Incorrect feedback revealing the right answer and example, and Next Question / Finish Quiz navigation. Implemented the completion QuizResultsScreen showing score, accuracy percentage, missed words review with bookmarking, Try Again, and Home actions. Added quiz_screen_test.dart covering all 10 questions, tap locking, feedback, scoring, and completion; flutter analyze and flutter test remain pending until Flutter SDK is installed.
+
+### Keylogger Report
+Newest local log setup/keylogger/Windows/logs/2026-12-24__13-00-21.log (1842 bytes, last updated 13:13:06 IST) has no newer entries since earlier commits. It reflects previous VS Code and Chrome activity rather than typing for the multiple-choice quiz build. No new keylogger data was recorded during this prompt. Local log files remain untracked and ignored by .gitignore.
+
+---
+
 ## [35c21f3] - 2026-12-24 15:18:24 IST
 
 - **Progression**: `16af2db` --> `862700c` --> `35c21f3`
