@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [16af2db] - 2026-12-24 15:16:25 IST
+
+- **Progression**: `a7e8667` --> `1098049` --> `16af2db`
+- **Old Commit Hash**: `a7e8667` (changelog commit: `1098049`)
+- **New Commit Hash**: `16af2db`
+- **Timestamp (IST)**: `2026-12-24 15:16:25 IST`
+- **Commit Message**: `feat: add favourite and saved words functionality`
+
+### Progression Summary
+Implemented SharedPreferencesStorageService backed by shared_preferences (JSON-serialized with safe error fallback) and wired it into app.dart so favourites, daily word, recent searches, and onboarding persist across app restarts. Updated OppositePairCard to display a heart favourite icon and optional meanings readout. Built SavedWordsScreen showing saved opposite pairs and both meanings, tap-to-open WordDetailScreen, swipe/tap removal with Undo snackbar, and a friendly empty state linked to the Dictionary tab via AppShell. Added saved_words_screen_test.dart including simulated restart persistence; flutter analyze and flutter test remain pending until Flutter SDK is installed.
+
+### Keylogger Report
+Newest local log setup/keylogger/Windows/logs/2026-12-24__13-00-21.log (1842 bytes, last updated 13:13:06 IST) has no newer entries since earlier commits. It reflects previous VS Code and Chrome activity rather than typing for the Saved Words feature. No new keylogger data was recorded during this prompt. Local log files remain untracked and ignored by .gitignore.
+
+---
+
 ## [a7e8667] - 2026-12-24 15:13:53 IST
 
 - **Progression**: `b2abb8e` --> `a26f244` --> `a7e8667`
