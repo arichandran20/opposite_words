@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [9dbe7d1] - 2026-12-24 14:49:32 IST
+
+- **Progression**: `3c6ebbf` --> `9df5ef3` --> `9dbe7d1`
+- **Old Commit Hash**: `3c6ebbf` (changelog commit: `9df5ef3`)
+- **New Commit Hash**: `9dbe7d1`
+- **Timestamp (IST)**: `2026-12-24 14:49:32 IST`
+- **Commit Message**: `feat: build Oppora home dashboard`
+
+### Progression Summary
+Built the full Oppora HomeDashboardScreen with welcome header, OpporaAppBar logo, search shortcut bar, gradient Daily Word card with live bookmark toggle, responsive learning categories grid, Practice Quiz card, Saved Words shortcut, and Learning Progress summary card. Added 8 initial sample opposite-word pairs across all 6 categories in LocalOppositeDataSource. Wired onSelectTab from AppShell so tab shortcuts switch tabs cleanly without stacking routes, and ensured every button navigates to its target screen. Added home_dashboard_screen_test.dart; flutter analyze and flutter test remain pending because Flutter SDK is still missing from PATH.
+
+### Keylogger Report
+Newest local log setup/keylogger/Windows/logs/2026-12-24__13-00-21.log (1842 bytes, last updated 13:13:06 IST) has no newer entries since earlier commits. It reflects previous VS Code and Chrome activity rather than typing for the home dashboard build. No new keylogger session data was created during this step. Local log files remain untracked and ignored by .gitignore.
+
+---
+
 ## [3c6ebbf] - 2026-12-24 14:46:29 IST
 
 - **Progression**: `00b0582` --> `7572f57` --> `3c6ebbf`
