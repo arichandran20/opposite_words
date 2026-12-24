@@ -22,7 +22,12 @@ class _AppShellState extends State<AppShell> {
   @override
   Widget build(BuildContext context) {
     final pages = [
-      HomeDashboardScreen(appState: widget.appState),
+      HomeDashboardScreen(
+        appState: widget.appState,
+        onSelectTab: (index) {
+          setState(() => _selectedIndex = index);
+        },
+      ),
       DictionaryScreen(appState: widget.appState),
       PracticeHubScreen(appState: widget.appState),
       SavedWordsScreen(appState: widget.appState),
