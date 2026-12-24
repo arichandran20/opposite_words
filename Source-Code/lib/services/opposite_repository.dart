@@ -25,17 +25,43 @@ class OppositeRepository {
     return _sortAlphabetically(source);
   }
 
+  /// Searches by original word and opposite, ignoring case and ranking
+  /// exact and prefix matches before partial matches.
   List<OppositePair> search(String query) {
     final normalized = query.trim().toLowerCase();
     if (normalized.isEmpty) {
       return _pairs;
     }
-    return _pairs.where((pair) {
-      return pair.word.toLowerCase().contains(normalized) ||
-          pair.opposite.toLowerCase().contains(normalized) ||
-          pair.exampleWord.toLowerCase().contains(normalized) ||
-          pair.exampleOpposite.toLowerCase().contains(normalized);
-    }).toList();
+
+    int scorePair(OppositePair pair) {
+      final word = pair.word.toLowerCase();
+      final opposite = pair.opposite.toLowerCase();
+      if (word == normalized || opposite == normalized) {
+        return 0;
+      }
+      if (word.startsWith(normalized) || opposite.startsWith(normalized)) {
+        return 1;
+      }
+      if (word.contains(normalized) || opposite.contains(normalized)) {
+        return 2;
+      }
+      return -1;
+    }
+
+    final matches = _pairs
+        .map((pair) => (pair: pair, score: scorePair(pair)))
+        .where((entry) => entry.score >= 0)
+        .toList();
+
+    matches.sort((a, b) {
+      final rankCompare = a.score.compareTo(b.score);
+      if (rankCompare != 0) {
+        return rankCompare;
+      }
+      return a.pair.word.toLowerCase().compareTo(b.pair.word.toLowerCase());
+    });
+
+    return matches.map((entry) => entry.pair).toList();
   }
 
   List<OppositePair> byCategory(String categoryId) {

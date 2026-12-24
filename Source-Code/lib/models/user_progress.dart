@@ -10,6 +10,7 @@ class UserProgress {
     this.studiedIds = const {},
     this.weakIds = const {},
     this.quizHistory = const [],
+    this.recentSearches = const [],
     this.streakDays = 0,
     this.dailyGoal = AppConstants.defaultDailyGoal,
     this.themeMode = ThemeMode.light,
@@ -21,6 +22,7 @@ class UserProgress {
   final Set<String> studiedIds;
   final Set<String> weakIds;
   final List<QuizResult> quizHistory;
+  final List<String> recentSearches;
   final int streakDays;
   final int dailyGoal;
   final ThemeMode themeMode;
@@ -32,6 +34,7 @@ class UserProgress {
     Set<String>? studiedIds,
     Set<String>? weakIds,
     List<QuizResult>? quizHistory,
+    List<String>? recentSearches,
     int? streakDays,
     int? dailyGoal,
     ThemeMode? themeMode,
@@ -43,6 +46,7 @@ class UserProgress {
       studiedIds: studiedIds ?? this.studiedIds,
       weakIds: weakIds ?? this.weakIds,
       quizHistory: quizHistory ?? this.quizHistory,
+      recentSearches: recentSearches ?? this.recentSearches,
       streakDays: streakDays ?? this.streakDays,
       dailyGoal: dailyGoal ?? this.dailyGoal,
       themeMode: themeMode ?? this.themeMode,
@@ -67,6 +71,9 @@ class UserProgress {
       quizHistory: (json['quizHistory'] as List<dynamic>? ?? const [])
           .map((item) => QuizResult.fromJson(item as Map<String, dynamic>))
           .toList(),
+      recentSearches: (json['recentSearches'] as List<dynamic>? ?? const [])
+          .map((item) => item as String)
+          .toList(),
       streakDays: json['streakDays'] as int? ?? 0,
       dailyGoal: json['dailyGoal'] as int? ?? AppConstants.defaultDailyGoal,
       themeMode: ThemeMode.values.firstWhere(
@@ -85,6 +92,7 @@ class UserProgress {
       'studiedIds': studiedIds.toList(),
       'weakIds': weakIds.toList(),
       'quizHistory': quizHistory.map((item) => item.toJson()).toList(),
+      'recentSearches': recentSearches,
       'streakDays': streakDays,
       'dailyGoal': dailyGoal,
       'themeMode': themeMode.name,

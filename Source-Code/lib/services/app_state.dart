@@ -75,6 +75,41 @@ class AppState extends ChangeNotifier {
     notifyListeners();
   }
 
+  Future<void> addRecentSearch(String query, {int maxItems = 8}) async {
+    final cleaned = query.trim();
+    if (cleaned.isEmpty) {
+      return;
+    }
+    final normalized = cleaned.toLowerCase();
+    final updated = [
+      cleaned,
+      ..._progress.recentSearches
+          .where((item) => item.toLowerCase() != normalized),
+    ].take(maxItems).toList();
+    _progress = _progress.copyWith(recentSearches: updated);
+    await storage.saveProgress(_progress);
+    notifyListeners();
+  }
+
+  Future<void> removeRecentSearch(String query) async {
+    final normalized = query.toLowerCase();
+    final updated = _progress.recentSearches
+        .where((item) => item.toLowerCase() != normalized)
+        .toList();
+    _progress = _progress.copyWith(recentSearches: updated);
+    await storage.saveProgress(_progress);
+    notifyListeners();
+  }
+
+  Future<void> clearRecentSearches() async {
+    if (_progress.recentSearches.isEmpty) {
+      return;
+    }
+    _progress = _progress.copyWith(recentSearches: const []);
+    await storage.saveProgress(_progress);
+    notifyListeners();
+  }
+
   Future<void> resetProgress() async {
     await storage.clearProgress();
     _progress = const UserProgress();
