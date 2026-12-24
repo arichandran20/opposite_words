@@ -4,6 +4,7 @@ import 'package:oppora/core/constants/app_routes.dart';
 import 'package:oppora/core/theme/app_theme.dart';
 import 'package:oppora/data/opposite_data_source.dart';
 import 'package:oppora/screens/categories/categories_screen.dart';
+import 'package:oppora/screens/onboarding/onboarding_screen.dart';
 import 'package:oppora/screens/quiz/quiz_screen.dart';
 import 'package:oppora/screens/quiz_results/quiz_results_screen.dart';
 import 'package:oppora/screens/search/word_search_screen.dart';
@@ -54,6 +55,8 @@ class _OpporaAppState extends State<OpporaApp> {
           home: SplashScreen(appState: _appState),
           routes: {
             AppRoutes.splash: (_) => SplashScreen(appState: _appState),
+            AppRoutes.onboarding: (_) =>
+                OnboardingScreen(appState: _appState),
             AppRoutes.search: (_) => WordSearchScreen(appState: _appState),
             AppRoutes.categories: (_) => CategoriesScreen(appState: _appState),
             AppRoutes.wordDetail: (_) => WordDetailScreen(appState: _appState),

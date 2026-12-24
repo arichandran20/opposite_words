@@ -13,6 +13,7 @@ class UserProgress {
     this.streakDays = 0,
     this.dailyGoal = AppConstants.defaultDailyGoal,
     this.themeMode = ThemeMode.light,
+    this.hasCompletedOnboarding = false,
   });
 
   final String learnerName;
@@ -23,6 +24,7 @@ class UserProgress {
   final int streakDays;
   final int dailyGoal;
   final ThemeMode themeMode;
+  final bool hasCompletedOnboarding;
 
   UserProgress copyWith({
     String? learnerName,
@@ -33,6 +35,7 @@ class UserProgress {
     int? streakDays,
     int? dailyGoal,
     ThemeMode? themeMode,
+    bool? hasCompletedOnboarding,
   }) {
     return UserProgress(
       learnerName: learnerName ?? this.learnerName,
@@ -43,6 +46,8 @@ class UserProgress {
       streakDays: streakDays ?? this.streakDays,
       dailyGoal: dailyGoal ?? this.dailyGoal,
       themeMode: themeMode ?? this.themeMode,
+      hasCompletedOnboarding:
+          hasCompletedOnboarding ?? this.hasCompletedOnboarding,
     );
   }
 
@@ -68,6 +73,8 @@ class UserProgress {
         (mode) => mode.name == themeName,
         orElse: () => ThemeMode.light,
       ),
+      hasCompletedOnboarding:
+          json['hasCompletedOnboarding'] as bool? ?? false,
     );
   }
 
@@ -81,6 +88,7 @@ class UserProgress {
       'streakDays': streakDays,
       'dailyGoal': dailyGoal,
       'themeMode': themeMode.name,
+      'hasCompletedOnboarding': hasCompletedOnboarding,
     };
   }
 }

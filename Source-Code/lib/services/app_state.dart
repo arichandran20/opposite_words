@@ -66,6 +66,15 @@ class AppState extends ChangeNotifier {
     notifyListeners();
   }
 
+  Future<void> completeOnboarding() async {
+    if (_progress.hasCompletedOnboarding) {
+      return;
+    }
+    _progress = _progress.copyWith(hasCompletedOnboarding: true);
+    await storage.saveProgress(_progress);
+    notifyListeners();
+  }
+
   Future<void> resetProgress() async {
     await storage.clearProgress();
     _progress = const UserProgress();

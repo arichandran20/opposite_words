@@ -5,6 +5,7 @@ import 'package:oppora/core/constants/app_constants.dart';
 import 'package:oppora/core/theme/app_colors.dart';
 import 'package:oppora/core/theme/app_spacing.dart';
 import 'package:oppora/core/theme/app_text_styles.dart';
+import 'package:oppora/screens/onboarding/onboarding_screen.dart';
 import 'package:oppora/services/app_state.dart';
 import 'package:oppora/widgets/app_shell.dart';
 import 'package:oppora/widgets/oppora_app_bar.dart';
@@ -93,8 +94,10 @@ class _SplashScreenState extends State<SplashScreen>
     }
 
     _hasNavigated = true;
-    final builder =
-        widget.destinationBuilder ?? (_) => AppShell(appState: widget.appState);
+    final builder = widget.destinationBuilder ??
+        (_) => widget.appState.progress.hasCompletedOnboarding
+            ? AppShell(appState: widget.appState)
+            : OnboardingScreen(appState: widget.appState);
 
     Navigator.of(context).pushReplacement(
       PageRouteBuilder<void>(
