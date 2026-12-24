@@ -1,0 +1,23 @@
+import 'package:flutter/material.dart';
+import 'package:oppora/services/app_state.dart';
+import 'package:oppora/widgets/module_placeholder.dart';
+
+/// Module 6: Practice activities hub.
+class PracticeHubScreen extends StatelessWidget {
+  const PracticeHubScreen({super.key, required this.appState});
+
+  final AppState appState;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('Practice')),
+      body: const ModulePlaceholder(
+        title: 'Practice Activities',
+        description:
+            'Choose quizzes, pair matching, fill-in-the-blank, or timed drills.',
+        icon: Icons.quiz_outlined,
+      ),
+    );
+  }
+}

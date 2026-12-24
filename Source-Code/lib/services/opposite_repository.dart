@@ -1,0 +1,38 @@
+import 'package:oppora/data/opposite_data_source.dart';
+import 'package:oppora/models/learning_category.dart';
+import 'package:oppora/models/opposite_pair.dart';
+
+/// Coordinates offline lookup, filtering, and search over opposite-word pairs.
+class OppositeRepository {
+  OppositeRepository({required this.dataSource});
+
+  final OppositeDataSource dataSource;
+
+  List<LearningCategory> _categories = const [];
+  List<OppositePair> _pairs = const [];
+
+  List<LearningCategory> get categories => _categories;
+  List<OppositePair> get pairs => _pairs;
+
+  Future<void> load() async {
+    _categories = await dataSource.loadCategories();
+    _pairs = await dataSource.loadPairs();
+  }
+
+  List<OppositePair> search(String query) {
+    final normalized = query.trim().toLowerCase();
+    if (normalized.isEmpty) {
+      return _pairs;
+    }
+    return _pairs.where((pair) {
+      return pair.word.toLowerCase().contains(normalized) ||
+          pair.opposite.toLowerCase().contains(normalized) ||
+          pair.exampleWord.toLowerCase().contains(normalized) ||
+          pair.exampleOpposite.toLowerCase().contains(normalized);
+    }).toList();
+  }
+
+  List<OppositePair> byCategory(String categoryId) {
+    return _pairs.where((pair) => pair.categoryId == categoryId).toList();
+  }
+}
