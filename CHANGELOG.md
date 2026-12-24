@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [b2abb8e] - 2026-12-24 15:12:08 IST
+
+- **Progression**: `cc44579` --> `218300c` --> `b2abb8e`
+- **Old Commit Hash**: `cc44579` (changelog commit: `218300c`)
+- **New Commit Hash**: `b2abb8e`
+- **Timestamp (IST)**: `2026-12-24 15:12:08 IST`
+- **Commit Message**: `feat: add opposite words learning categories`
+
+### Progression Summary
+Organized Oppora into the 8 requested learning categories (Emotions, Size, Nature, Speed, Actions, Qualities, Time, Position) and expanded Source-Code/assets/data/opposites.json to 131 validated pairs with zero missing fields or duplicate words (including Love/Hate, Tall/Short, Quick/Slow, Accept/Reject, Good/Bad, Before/After, and Above/Below). Updated HomeDashboardScreen icon mappings and built CategoriesScreen with responsive category cards, word counts, sample previews, and CategoryWordsScreen with difficulty filter chips and WordDetail navigation. Added categories_screen_test.dart; flutter analyze and flutter test remain pending until Flutter SDK is installed.
+
+### Keylogger Report
+Newest local log setup/keylogger/Windows/logs/2026-12-24__13-00-21.log (1842 bytes, last updated 13:13:06 IST) has no newer entries since earlier commits. It reflects previous VS Code and Chrome activity rather than typing for the learning categories update. No new keylogger data was recorded during this prompt. Local log files remain untracked and ignored by .gitignore.
+
+---
+
 ## [cc44579] - 2026-12-24 15:08:07 IST
 
 - **Progression**: `201d178` --> `ac3b719` --> `cc44579`
