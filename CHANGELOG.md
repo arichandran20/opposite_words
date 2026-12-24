@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [3c6ebbf] - 2026-12-24 14:46:29 IST
+
+- **Progression**: `00b0582` --> `7572f57` --> `3c6ebbf`
+- **Old Commit Hash**: `00b0582` (changelog commit: `7572f57`)
+- **New Commit Hash**: `3c6ebbf`
+- **Timestamp (IST)**: `2026-12-24 14:46:29 IST`
+- **Commit Message**: `feat: add Oppora onboarding experience`
+
+### Progression Summary
+Added a three-page OnboardingScreen covering Discover Opposite Words, Learn with Examples, and Practice and Improve with gradient icon cards, highlight previews, Skip/Next/Get Started controls, animated pill indicators, and smooth transitions. Added hasCompletedOnboarding to UserProgress (JSON-serialized) and completeOnboarding() to AppState via StorageService. Wired SplashScreen to show OnboardingScreen on first launch and skip directly to AppShell once completed, and registered AppRoutes.onboarding. Added onboarding_screen_test.dart; flutter analyze and flutter test remain pending until Flutter SDK is installed.
+
+### Keylogger Report
+Newest local log setup/keylogger/Windows/logs/2026-12-24__13-00-21.log (1842 bytes, last updated 13:13:06 IST) has no newer entries since earlier commits. It reflects previous VS Code and Chrome activity rather than typing for the onboarding screen changes. No new keylogger data was recorded during this prompt. Local log files remain untracked and ignored by .gitignore.
+
+---
+
 ## [00b0582] - 2026-12-24 14:40:49 IST
 
 - **Progression**: `c9e502e` --> `5193fea` --> `00b0582`
