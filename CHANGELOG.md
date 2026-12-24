@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [00b0582] - 2026-12-24 14:40:49 IST
+
+- **Progression**: `c9e502e` --> `5193fea` --> `00b0582`
+- **Old Commit Hash**: `c9e502e` (changelog commit: `5193fea`)
+- **New Commit Hash**: `00b0582`
+- **Timestamp (IST)**: `2026-12-24 14:40:49 IST`
+- **Commit Message**: `feat: add Oppora splash screen`
+
+### Progression Summary
+Added a responsive branded SplashScreen using Oppora's purple-blue gradient, OpporaBrandMark logo, wordmark, tagline, fade/scale entrance animation, and linear progress bar. Wired SplashScreen as the initial route in app.dart with AppRoutes.splash and smooth fade pushReplacement to AppShell once AppState is ready (650ms minimum). Removed the unused AppShell import from app.dart and added splash_screen_test.dart to verify branding and navigation. Attempted flutter analyze and flutter test; both remain pending because Flutter SDK is still missing from PATH.
+
+### Keylogger Report
+Newest local log setup/keylogger/Windows/logs/2026-12-24__13-00-21.log (1842 bytes, last updated 13:13:06 IST) has no newer entries since the previous commit. It reflects earlier VS Code and Chrome activity rather than typing for the splash screen step. No new keylogger session data was logged for these changes. Local log files remain untracked and ignored by .gitignore.
+
+---
+
 ## [c9e502e] - 2026-12-24 14:37:33 IST
 
 - **Progression**: `3f6a734` --> `5c37612` --> `c9e502e`
