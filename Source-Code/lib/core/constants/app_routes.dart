@@ -1,5 +1,6 @@
 /// Named route identifiers for Oppora screens.
 abstract final class AppRoutes {
+  static const String splash = '/splash';
   static const String home = '/';
   static const String dictionary = '/dictionary';
   static const String search = '/search';

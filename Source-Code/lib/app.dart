@@ -7,11 +7,11 @@ import 'package:oppora/screens/categories/categories_screen.dart';
 import 'package:oppora/screens/quiz/quiz_screen.dart';
 import 'package:oppora/screens/quiz_results/quiz_results_screen.dart';
 import 'package:oppora/screens/search/word_search_screen.dart';
+import 'package:oppora/screens/splash/splash_screen.dart';
 import 'package:oppora/screens/word_detail/word_detail_screen.dart';
 import 'package:oppora/services/app_state.dart';
 import 'package:oppora/services/opposite_repository.dart';
 import 'package:oppora/services/storage_service.dart';
-import 'package:oppora/widgets/app_shell.dart';
 
 /// Root widget for Oppora.
 class OpporaApp extends StatefulWidget {
@@ -51,8 +51,9 @@ class _OpporaAppState extends State<OpporaApp> {
           theme: AppTheme.light(),
           darkTheme: AppTheme.dark(),
           themeMode: _appState.progress.themeMode,
-          home: AppShell(appState: _appState),
+          home: SplashScreen(appState: _appState),
           routes: {
+            AppRoutes.splash: (_) => SplashScreen(appState: _appState),
             AppRoutes.search: (_) => WordSearchScreen(appState: _appState),
             AppRoutes.categories: (_) => CategoriesScreen(appState: _appState),
             AppRoutes.wordDetail: (_) => WordDetailScreen(appState: _appState),
