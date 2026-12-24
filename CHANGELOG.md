@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [35c21f3] - 2026-12-24 15:18:24 IST
+
+- **Progression**: `16af2db` --> `862700c` --> `35c21f3`
+- **Old Commit Hash**: `16af2db` (changelog commit: `862700c`)
+- **New Commit Hash**: `35c21f3`
+- **Timestamp (IST)**: `2026-12-24 15:18:24 IST`
+- **Commit Message**: `feat: add interactive vocabulary practice activities`
+
+### Progression Summary
+Expanded PracticeActivityType to all 5 requested activities (Match the Opposite, Fill in the Missing Opposite, Choose the Correct Answer, Identify the Opposite Word, True or False) with simple English titles, subtitles, and instructions, plus a unified PracticeQuestion model. Created PracticeGenerator to build non-duplicate distractors, sentence blanks, and balanced true/false pairs offline. Built PracticeHubScreen with session stats and activity cards, and PracticeActivityScreen showing one question at a time, immediate green/red feedback revealing the correct answer when wrong, explanation, score tracking, and Next Question / See Results navigation. Added practice_activities_test.dart; flutter analyze and flutter test remain pending until Flutter SDK is installed.
+
+### Keylogger Report
+Newest local log setup/keylogger/Windows/logs/2026-12-24__13-00-21.log (1842 bytes, last updated 13:13:06 IST) has no newer entries since earlier commits. It reflects previous VS Code and Chrome activity rather than typing for the practice activities module. No new keylogger data was recorded during this prompt. Local log files remain untracked and ignored by .gitignore.
+
+---
+
 ## [16af2db] - 2026-12-24 15:16:25 IST
 
 - **Progression**: `a7e8667` --> `1098049` --> `16af2db`
