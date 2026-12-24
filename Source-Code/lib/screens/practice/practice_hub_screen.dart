@@ -3,6 +3,7 @@ import 'package:oppora/core/theme/app_colors.dart';
 import 'package:oppora/core/theme/app_spacing.dart';
 import 'package:oppora/core/theme/app_text_styles.dart';
 import 'package:oppora/models/quiz_models.dart';
+import 'package:oppora/screens/practice/matching_game_screen.dart';
 import 'package:oppora/screens/practice/practice_activity_screen.dart';
 import 'package:oppora/services/app_state.dart';
 import 'package:oppora/widgets/oppora_app_bar.dart';
@@ -27,10 +28,12 @@ class PracticeHubScreen extends StatelessWidget {
   void _startActivity(BuildContext context, PracticeActivityType type) {
     Navigator.of(context).push(
       MaterialPageRoute<void>(
-        builder: (_) => PracticeActivityScreen(
-          appState: appState,
-          activityType: type,
-        ),
+        builder: (_) => type == PracticeActivityType.matchOpposite
+            ? MatchingGameScreen(appState: appState)
+            : PracticeActivityScreen(
+                appState: appState,
+                activityType: type,
+              ),
       ),
     );
   }
