@@ -25,40 +25,52 @@ class LocalOppositeDataSource implements OppositeDataSource {
   Future<List<LearningCategory>> loadCategories() async {
     return const [
       LearningCategory(
-        id: 'daily_life',
-        name: 'Daily Life',
-        description: 'Everyday words used at home and in conversation.',
-        iconKey: 'home',
-      ),
-      LearningCategory(
         id: 'emotions',
         name: 'Emotions',
-        description: 'Express feelings, moods, and attitudes clearly.',
+        description: 'Feelings and moods like Happy/Sad and Love/Hate.',
         iconKey: 'mood',
+      ),
+      LearningCategory(
+        id: 'size',
+        name: 'Size',
+        description: 'Dimensions and scale like Big/Small and Tall/Short.',
+        iconKey: 'straighten',
       ),
       LearningCategory(
         id: 'nature',
         name: 'Nature',
-        description: 'Weather, landscapes, and the physical world.',
+        description: 'Weather and elements like Hot/Cold and Wet/Dry.',
         iconKey: 'eco',
       ),
       LearningCategory(
-        id: 'school_work',
-        name: 'School & Work',
-        description: 'Vocabulary for study, planning, and tasks.',
-        iconKey: 'school',
+        id: 'speed',
+        name: 'Speed',
+        description: 'Pace and motion like Fast/Slow and Quick/Slow.',
+        iconKey: 'speed',
       ),
       LearningCategory(
         id: 'actions',
         name: 'Actions',
-        description: 'Common verbs and opposite movements.',
+        description: 'Opposite verbs like Accept/Reject and Begin/End.',
         iconKey: 'bolt',
       ),
       LearningCategory(
-        id: 'descriptors',
-        name: 'Descriptors',
-        description: 'Adjectives for size, quality, and appearance.',
-        iconKey: 'tune',
+        id: 'qualities',
+        name: 'Qualities',
+        description: 'Traits and standards like Good/Bad and Strong/Weak.',
+        iconKey: 'star',
+      ),
+      LearningCategory(
+        id: 'time',
+        name: 'Time',
+        description: 'Order and duration like Early/Late and Before/After.',
+        iconKey: 'schedule',
+      ),
+      LearningCategory(
+        id: 'position',
+        name: 'Position',
+        description: 'Direction and place like Above/Below and Inside/Outside.',
+        iconKey: 'place',
       ),
     ];
   }

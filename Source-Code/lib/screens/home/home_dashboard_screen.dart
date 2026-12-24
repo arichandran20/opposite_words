@@ -377,11 +377,16 @@ class _CategoriesGrid extends StatelessWidget {
 
   IconData _iconForKey(String key) {
     return switch (key) {
-      'home' => Icons.home_outlined,
       'mood' => Icons.mood_outlined,
+      'straighten' => Icons.straighten_rounded,
       'eco' => Icons.eco_outlined,
-      'school' => Icons.school_outlined,
+      'speed' => Icons.speed_rounded,
       'bolt' => Icons.bolt_outlined,
+      'star' => Icons.star_outline_rounded,
+      'schedule' => Icons.schedule_rounded,
+      'place' => Icons.place_outlined,
+      'home' => Icons.home_outlined,
+      'school' => Icons.school_outlined,
       'tune' => Icons.tune_outlined,
       _ => Icons.category_outlined,
     };
