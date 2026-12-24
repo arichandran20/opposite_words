@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [cc44579] - 2026-12-24 15:08:07 IST
+
+- **Progression**: `201d178` --> `ac3b719` --> `cc44579`
+- **Old Commit Hash**: `201d178` (changelog commit: `ac3b719`)
+- **New Commit Hash**: `cc44579`
+- **Timestamp (IST)**: `2026-12-24 15:08:07 IST`
+- **Commit Message**: `feat: add detailed word learning screen`
+
+### Progression Summary
+Extended OppositePair with meanings, phonetic pronunciations, and synonyms, and enriched all 108 pairs in Source-Code/assets/data/opposites.json (validated complete with zero missing fields). Added PronunciationService for offline phonetic guidance and OppositeRepository.relatedPairs() to surface matching category pairs. Built the full beginner-friendly WordDetailScreen with gradient hero pair card, pronunciation buttons, word/opposite meaning cards with highlighted example sentences, synonyms chips, usage tip card, Add to Favourites/Mark Studied actions, and Related Opposite Words navigation. Added word_detail_screen_test.dart; flutter analyze and flutter test remain pending until Flutter SDK is installed.
+
+### Keylogger Report
+Newest local log setup/keylogger/Windows/logs/2026-12-24__13-00-21.log (1842 bytes, last updated 13:13:06 IST) has no newer entries since earlier commits. It reflects previous VS Code and Chrome activity rather than typing for the word detail screen. No new keylogger data was recorded during this prompt. Local log files remain untracked and ignored by .gitignore.
+
+---
+
 ## [201d178] - 2026-12-24 15:04:16 IST
 
 - **Progression**: `3dd6fc0` --> `5af1991` --> `201d178`
