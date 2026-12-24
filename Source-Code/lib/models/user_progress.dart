@@ -15,6 +15,8 @@ class UserProgress {
     this.dailyGoal = AppConstants.defaultDailyGoal,
     this.themeMode = ThemeMode.light,
     this.hasCompletedOnboarding = false,
+    this.dailyWordDate = '',
+    this.dailyWordPairId = '',
   });
 
   final String learnerName;
@@ -27,6 +29,8 @@ class UserProgress {
   final int dailyGoal;
   final ThemeMode themeMode;
   final bool hasCompletedOnboarding;
+  final String dailyWordDate;
+  final String dailyWordPairId;
 
   UserProgress copyWith({
     String? learnerName,
@@ -39,6 +43,8 @@ class UserProgress {
     int? dailyGoal,
     ThemeMode? themeMode,
     bool? hasCompletedOnboarding,
+    String? dailyWordDate,
+    String? dailyWordPairId,
   }) {
     return UserProgress(
       learnerName: learnerName ?? this.learnerName,
@@ -52,6 +58,8 @@ class UserProgress {
       themeMode: themeMode ?? this.themeMode,
       hasCompletedOnboarding:
           hasCompletedOnboarding ?? this.hasCompletedOnboarding,
+      dailyWordDate: dailyWordDate ?? this.dailyWordDate,
+      dailyWordPairId: dailyWordPairId ?? this.dailyWordPairId,
     );
   }
 
@@ -82,6 +90,8 @@ class UserProgress {
       ),
       hasCompletedOnboarding:
           json['hasCompletedOnboarding'] as bool? ?? false,
+      dailyWordDate: json['dailyWordDate'] as String? ?? '',
+      dailyWordPairId: json['dailyWordPairId'] as String? ?? '',
     );
   }
 
@@ -97,6 +107,8 @@ class UserProgress {
       'dailyGoal': dailyGoal,
       'themeMode': themeMode.name,
       'hasCompletedOnboarding': hasCompletedOnboarding,
+      'dailyWordDate': dailyWordDate,
+      'dailyWordPairId': dailyWordPairId,
     };
   }
 }

@@ -58,7 +58,7 @@ class HomeDashboardScreen extends StatelessWidget {
       builder: (context, _) {
         final progress = appState.progress;
         final pairs = appState.pairs;
-        final dailyPair = pairs.isNotEmpty ? pairs.first : null;
+        final dailyPair = appState.dailyWord;
         final categories = appState.categories;
 
         final totalQuizQuestions = progress.quizHistory.fold<int>(
@@ -107,6 +107,7 @@ class HomeDashboardScreen extends StatelessWidget {
                     if (dailyPair != null) ...[
                       _DailyWordCard(
                         pair: dailyPair,
+                        dateLabel: appState.dailyWordDate,
                         isSaved: progress.savedIds.contains(dailyPair.id),
                         onToggleSave: () => appState.toggleSaved(dailyPair.id),
                         onViewDetails: () =>
@@ -220,12 +221,14 @@ class _SearchShortcutBar extends StatelessWidget {
 class _DailyWordCard extends StatelessWidget {
   const _DailyWordCard({
     required this.pair,
+    required this.dateLabel,
     required this.isSaved,
     required this.onToggleSave,
     required this.onViewDetails,
   });
 
   final OppositePair pair;
+  final String dateLabel;
   final bool isSaved;
   final VoidCallback onToggleSave;
   final VoidCallback onViewDetails;
@@ -241,7 +244,6 @@ class _DailyWordCard extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Container(
                 padding: const EdgeInsets.symmetric(
@@ -252,19 +254,42 @@ class _DailyWordCard extends StatelessWidget {
                   color: const Color(0x2EFFFFFF),
                   borderRadius: AppSpacing.borderRadiusSm,
                 ),
-                child: Text(
-                  'DAILY WORD',
-                  style: AppTextStyles.badge.copyWith(
-                    color: AppColors.white,
-                    letterSpacing: 0.8,
-                  ),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    const Icon(
+                      Icons.calendar_today_rounded,
+                      size: 12,
+                      color: AppColors.white,
+                    ),
+                    const SizedBox(width: 6),
+                    Text(
+                      'DAILY WORD',
+                      style: AppTextStyles.badge.copyWith(
+                        color: AppColors.white,
+                        letterSpacing: 0.8,
+                      ),
+                    ),
+                  ],
                 ),
               ),
+              if (dateLabel.isNotEmpty) ...[
+                const SizedBox(width: AppSpacing.sm),
+                Text(
+                  dateLabel,
+                  style: AppTextStyles.caption.copyWith(
+                    color: const Color(0xCCFFFFFF),
+                  ),
+                ),
+              ],
+              const Spacer(),
               IconButton(
                 tooltip: isSaved ? 'Remove from saved' : 'Save daily word',
                 onPressed: onToggleSave,
                 icon: Icon(
-                  isSaved ? Icons.bookmark_rounded : Icons.bookmark_border_rounded,
+                  isSaved
+                      ? Icons.bookmark_rounded
+                      : Icons.bookmark_border_rounded,
                   color: AppColors.white,
                 ),
               ),
@@ -304,29 +329,103 @@ class _DailyWordCard extends StatelessWidget {
               color: const Color(0xDDFFFFFF),
             ),
           ),
-          const SizedBox(height: AppSpacing.md),
-          Text(
-            '"${pair.exampleWord}"',
-            style: AppTextStyles.body.copyWith(
-              color: const Color(0xF0FFFFFF),
-              fontStyle: FontStyle.italic,
-            ),
-          ),
-          const SizedBox(height: AppSpacing.lg),
-          ElevatedButton.icon(
-            style: ElevatedButton.styleFrom(
-              backgroundColor: AppColors.white,
-              foregroundColor: AppColors.primaryPurpleDark,
-              minimumSize: const Size(0, 44),
-              elevation: 0,
-              shape: const RoundedRectangleBorder(
+          if (pair.wordMeaning.isNotEmpty ||
+              pair.oppositeMeaning.isNotEmpty) ...[
+            const SizedBox(height: AppSpacing.md),
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.all(AppSpacing.md),
+              decoration: BoxDecoration(
+                color: const Color(0x1FFFFFFF),
                 borderRadius: AppSpacing.borderRadiusMd,
               ),
-              textStyle: AppTextStyles.button.copyWith(fontSize: 14),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  if (pair.wordMeaning.isNotEmpty)
+                    Text(
+                      '${pair.word}: ${pair.wordMeaning}',
+                      style: AppTextStyles.bodyMuted.copyWith(
+                        color: const Color(0xF5FFFFFF),
+                        fontSize: 13,
+                      ),
+                    ),
+                  if (pair.wordMeaning.isNotEmpty &&
+                      pair.oppositeMeaning.isNotEmpty)
+                    const SizedBox(height: AppSpacing.xs),
+                  if (pair.oppositeMeaning.isNotEmpty)
+                    Text(
+                      '${pair.opposite}: ${pair.oppositeMeaning}',
+                      style: AppTextStyles.bodyMuted.copyWith(
+                        color: const Color(0xE6E0E7FF),
+                        fontSize: 13,
+                      ),
+                    ),
+                ],
+              ),
             ),
-            onPressed: onViewDetails,
-            icon: const Icon(Icons.menu_book_rounded, size: 18),
-            label: const Text('Study Pair'),
+          ],
+          const SizedBox(height: AppSpacing.md),
+          if (pair.exampleWord.isNotEmpty)
+            Text(
+              '"${pair.exampleWord}"',
+              style: AppTextStyles.body.copyWith(
+                color: const Color(0xF0FFFFFF),
+                fontStyle: FontStyle.italic,
+                fontSize: 14,
+              ),
+            ),
+          if (pair.exampleOpposite.isNotEmpty) ...[
+            const SizedBox(height: AppSpacing.xs),
+            Text(
+              '"${pair.exampleOpposite}"',
+              style: AppTextStyles.body.copyWith(
+                color: const Color(0xDDE0E7FF),
+                fontStyle: FontStyle.italic,
+                fontSize: 14,
+              ),
+            ),
+          ],
+          const SizedBox(height: AppSpacing.lg),
+          Wrap(
+            spacing: AppSpacing.sm,
+            runSpacing: AppSpacing.sm,
+            children: [
+              ElevatedButton.icon(
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: AppColors.white,
+                  foregroundColor: AppColors.primaryPurpleDark,
+                  minimumSize: const Size(0, 44),
+                  elevation: 0,
+                  shape: const RoundedRectangleBorder(
+                    borderRadius: AppSpacing.borderRadiusMd,
+                  ),
+                  textStyle: AppTextStyles.button.copyWith(fontSize: 14),
+                ),
+                onPressed: onViewDetails,
+                icon: const Icon(Icons.menu_book_rounded, size: 18),
+                label: const Text('Study Pair'),
+              ),
+              OutlinedButton.icon(
+                style: OutlinedButton.styleFrom(
+                  foregroundColor: AppColors.white,
+                  side: const BorderSide(color: Color(0x99FFFFFF)),
+                  minimumSize: const Size(0, 44),
+                  shape: const RoundedRectangleBorder(
+                    borderRadius: AppSpacing.borderRadiusMd,
+                  ),
+                  textStyle: AppTextStyles.button.copyWith(fontSize: 14),
+                ),
+                onPressed: onToggleSave,
+                icon: Icon(
+                  isSaved
+                      ? Icons.bookmark_rounded
+                      : Icons.bookmark_border_rounded,
+                  size: 18,
+                ),
+                label: Text(isSaved ? 'Saved' : 'Save Word'),
+              ),
+            ],
           ),
         ],
       ),
