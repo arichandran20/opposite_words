@@ -30,7 +30,12 @@ class _AppShellState extends State<AppShell> {
       ),
       DictionaryScreen(appState: widget.appState),
       PracticeHubScreen(appState: widget.appState),
-      SavedWordsScreen(appState: widget.appState),
+      SavedWordsScreen(
+        appState: widget.appState,
+        onExploreDictionary: () {
+          setState(() => _selectedIndex = 1);
+        },
+      ),
       ProfileSettingsScreen(appState: widget.appState),
     ];
 

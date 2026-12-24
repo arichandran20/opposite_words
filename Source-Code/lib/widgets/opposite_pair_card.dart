@@ -14,6 +14,7 @@ class OppositePairCard extends StatelessWidget {
     required this.isSaved,
     required this.onToggleSave,
     required this.onTap,
+    this.showMeanings = false,
   });
 
   final OppositePair pair;
@@ -21,6 +22,9 @@ class OppositePairCard extends StatelessWidget {
   final bool isSaved;
   final VoidCallback onToggleSave;
   final VoidCallback onTap;
+
+  /// When true, displays both word and opposite meanings inside the card.
+  final bool showMeanings;
 
   @override
   Widget build(BuildContext context) {
@@ -63,15 +67,17 @@ class OppositePairCard extends StatelessWidget {
                 ),
               ),
               IconButton(
-                tooltip: isSaved ? 'Remove saved word' : 'Save word',
+                tooltip: isSaved
+                    ? 'Remove from favourites'
+                    : 'Add to favourites',
                 visualDensity: VisualDensity.compact,
                 onPressed: onToggleSave,
                 icon: Icon(
                   isSaved
-                      ? Icons.bookmark_rounded
-                      : Icons.bookmark_border_rounded,
+                      ? Icons.favorite_rounded
+                      : Icons.favorite_border_rounded,
                   color: isSaved
-                      ? colorScheme.primary
+                      ? AppColors.primaryPurple
                       : colorScheme.onSurfaceVariant,
                 ),
               ),
@@ -99,7 +105,24 @@ class OppositePairCard extends StatelessWidget {
               ),
             ],
           ),
-          if (pair.exampleWord.isNotEmpty) ...[
+          if (showMeanings &&
+              (pair.wordMeaning.isNotEmpty ||
+                  pair.oppositeMeaning.isNotEmpty)) ...[
+            const SizedBox(height: AppSpacing.sm),
+            if (pair.wordMeaning.isNotEmpty)
+              Text(
+                '${pair.word}: ${pair.wordMeaning}',
+                style: textTheme.bodySmall?.copyWith(fontSize: 13),
+              ),
+            if (pair.wordMeaning.isNotEmpty &&
+                pair.oppositeMeaning.isNotEmpty)
+              const SizedBox(height: 3),
+            if (pair.oppositeMeaning.isNotEmpty)
+              Text(
+                '${pair.opposite}: ${pair.oppositeMeaning}',
+                style: textTheme.bodySmall?.copyWith(fontSize: 13),
+              ),
+          ] else if (pair.exampleWord.isNotEmpty) ...[
             const SizedBox(height: AppSpacing.sm),
             Text(
               pair.exampleWord,

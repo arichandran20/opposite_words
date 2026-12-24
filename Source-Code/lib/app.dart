@@ -30,7 +30,7 @@ class _OpporaAppState extends State<OpporaApp> {
     super.initState();
     final dataSource = LocalOppositeDataSource();
     final repository = OppositeRepository(dataSource: dataSource);
-    final storage = InMemoryStorageService();
+    final storage = SharedPreferencesStorageService();
     _appState = AppState(repository: repository, storage: storage);
     _appState.initialize();
   }
