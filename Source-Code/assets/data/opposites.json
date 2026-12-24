@@ -8,7 +8,19 @@
     "difficulty": "beginner",
     "exampleWord": "They visited an ancient temple built centuries ago.",
     "exampleOpposite": "The museum sits beside a modern glass library.",
-    "usageTip": "Use \"ancient\" for very old history and \"modern\" for present-day style."
+    "usageTip": "Use \"ancient\" for very old history and \"modern\" for present-day style.",
+    "wordMeaning": "Belonging to the very distant past; no longer in existence.",
+    "oppositeMeaning": "Relating to the present or recent times; up to date.",
+    "wordPronunciation": "/ˈeɪn.ʃənt/",
+    "oppositePronunciation": "/ˈmɒd.ən/",
+    "wordSynonyms": [
+      "old",
+      "antique"
+    ],
+    "oppositeSynonyms": [
+      "contemporary",
+      "current"
+    ]
   },
   {
     "id": "pair_002",
@@ -19,7 +31,19 @@
     "difficulty": "beginner",
     "exampleWord": "A polite greeting sets a warm tone for any conversation.",
     "exampleOpposite": "Interrupting someone mid-sentence can sound rude.",
-    "usageTip": "Helpful for describing both spoken tone and everyday behavior."
+    "usageTip": "Helpful for describing both spoken tone and everyday behavior.",
+    "wordMeaning": "Showing good manners and respect for other people.",
+    "oppositeMeaning": "Showing a lack of manners or respect; impolite.",
+    "wordPronunciation": "/pəˈlaɪt/",
+    "oppositePronunciation": "/ruːd/",
+    "wordSynonyms": [
+      "courteous",
+      "respectful"
+    ],
+    "oppositeSynonyms": [
+      "impolite",
+      "discourteous"
+    ]
   },
   {
     "id": "pair_003",
@@ -30,7 +54,19 @@
     "difficulty": "beginner",
     "exampleWord": "We arrived early to find good seats near the front.",
     "exampleOpposite": "Heavy traffic made him late for the morning train.",
-    "usageTip": "Both words can also act as adverbs modifying verbs like \"arrive\"."
+    "usageTip": "Both words can also act as adverbs modifying verbs like \"arrive\".",
+    "wordMeaning": "Happening or arriving before the usual or expected time.",
+    "oppositeMeaning": "Happening or arriving after the expected time.",
+    "wordPronunciation": "/ˈɜː.li/",
+    "oppositePronunciation": "/leɪt/",
+    "wordSynonyms": [
+      "prompt",
+      "ahead"
+    ],
+    "oppositeSynonyms": [
+      "delayed",
+      "tardy"
+    ]
   },
   {
     "id": "pair_004",
@@ -41,7 +77,19 @@
     "difficulty": "beginner",
     "exampleWord": "She wiped the kitchen table until it was clean.",
     "exampleOpposite": "The children left their dirty boots by the doorway.",
-    "usageTip": "\"Clean\" also works as a verb meaning to remove dirt."
+    "usageTip": "\"Clean\" also works as a verb meaning to remove dirt.",
+    "wordMeaning": "Free from dirt, marks, or unwanted mess.",
+    "oppositeMeaning": "Covered or marked with dirt or stains.",
+    "wordPronunciation": "/kliːn/",
+    "oppositePronunciation": "/ˈdɜː.ti/",
+    "wordSynonyms": [
+      "spotless",
+      "neat"
+    ],
+    "oppositeSynonyms": [
+      "filthy",
+      "soiled"
+    ]
   },
   {
     "id": "pair_005",
@@ -52,7 +100,19 @@
     "difficulty": "beginner",
     "exampleWord": "The corner cafe serves a cheap and tasty lunch.",
     "exampleOpposite": "Repairing the antique watch turned out to be expensive.",
-    "usageTip": "Use \"affordable\" when you want a more positive tone than \"cheap\"."
+    "usageTip": "Use \"affordable\" when you want a more positive tone than \"cheap\".",
+    "wordMeaning": "Low in price; costing relatively little money.",
+    "oppositeMeaning": "Costing a lot of money; high in price.",
+    "wordPronunciation": "/tʃiːp/",
+    "oppositePronunciation": "/ɪkˈspen.sɪv/",
+    "wordSynonyms": [
+      "inexpensive",
+      "affordable"
+    ],
+    "oppositeSynonyms": [
+      "costly",
+      "pricey"
+    ]
   },
   {
     "id": "pair_006",
@@ -63,7 +123,19 @@
     "difficulty": "beginner",
     "exampleWord": "The water bottle is full after refilling at the tap.",
     "exampleOpposite": "The theater looked empty an hour before the show.",
-    "usageTip": "Use this pair for containers, schedules, and rooms."
+    "usageTip": "Use this pair for containers, schedules, and rooms.",
+    "wordMeaning": "Containing as much as possible; having no empty space.",
+    "oppositeMeaning": "Containing nothing; having no people or things inside.",
+    "wordPronunciation": "/fʊl/",
+    "oppositePronunciation": "/ˈemp.ti/",
+    "wordSynonyms": [
+      "packed",
+      "complete"
+    ],
+    "oppositeSynonyms": [
+      "vacant",
+      "hollow"
+    ]
   },
   {
     "id": "pair_007",
@@ -74,7 +146,19 @@
     "difficulty": "beginner",
     "exampleWord": "Stay inside until the rain shower stops.",
     "exampleOpposite": "The dog waited patiently outside by the gate.",
-    "usageTip": "Both words work as adverbs, prepositions, or adjectives."
+    "usageTip": "Both words work as adverbs, prepositions, or adjectives.",
+    "wordMeaning": "Within the inner part or interior of something.",
+    "oppositeMeaning": "Beyond the outer boundary; in the open air.",
+    "wordPronunciation": "/ˌɪnˈsaɪd/",
+    "oppositePronunciation": "/ˌaʊtˈsaɪd/",
+    "wordSynonyms": [
+      "indoors",
+      "within"
+    ],
+    "oppositeSynonyms": [
+      "outdoors",
+      "exterior"
+    ]
   },
   {
     "id": "pair_008",
@@ -85,7 +169,19 @@
     "difficulty": "beginner",
     "exampleWord": "The bakery is very near our apartment building.",
     "exampleOpposite": "The airport is far from the town center.",
-    "usageTip": "Pair \"near\" with \"to\" only when emphasizing closeness; \"far\" pairs with \"from\"."
+    "usageTip": "Pair \"near\" with \"to\" only when emphasizing closeness; \"far\" pairs with \"from\".",
+    "wordMeaning": "A short distance away in space or time.",
+    "oppositeMeaning": "At a great distance in space or time.",
+    "wordPronunciation": "/nɪə/",
+    "oppositePronunciation": "/fɑː/",
+    "wordSynonyms": [
+      "close",
+      "nearby"
+    ],
+    "oppositeSynonyms": [
+      "distant",
+      "remote"
+    ]
   },
   {
     "id": "pair_009",
@@ -96,7 +192,19 @@
     "difficulty": "beginner",
     "exampleWord": "The bookstore stays open until nine every evening.",
     "exampleOpposite": "The post office is closed on public holidays.",
-    "usageTip": "Use \"closed\" (not \"close\") as the adjective opposite to \"open\"."
+    "usageTip": "Use \"closed\" (not \"close\") as the adjective opposite to \"open\".",
+    "wordMeaning": "Not closed or blocked; allowing access or passage.",
+    "oppositeMeaning": "Not open; shut or unavailable for access.",
+    "wordPronunciation": "/ˈəʊ.pən/",
+    "oppositePronunciation": "/kləʊzd/",
+    "wordSynonyms": [
+      "accessible",
+      "unlocked"
+    ],
+    "oppositeSynonyms": [
+      "shut",
+      "sealed"
+    ]
   },
   {
     "id": "pair_010",
@@ -107,7 +215,19 @@
     "difficulty": "beginner",
     "exampleWord": "Always use a safe crosswalk on busy streets.",
     "exampleOpposite": "Driving on icy roads without winter tires is dangerous.",
-    "usageTip": "\"Safe\" emphasizes protection from harm; \"dangerous\" warns of risk."
+    "usageTip": "\"Safe\" emphasizes protection from harm; \"dangerous\" warns of risk.",
+    "wordMeaning": "Protected from danger, harm, or risk.",
+    "oppositeMeaning": "Likely to cause harm, injury, or loss.",
+    "wordPronunciation": "/seɪf/",
+    "oppositePronunciation": "/ˈdeɪn.dʒər.əs/",
+    "wordSynonyms": [
+      "secure",
+      "harmless"
+    ],
+    "oppositeSynonyms": [
+      "risky",
+      "hazardous"
+    ]
   },
   {
     "id": "pair_011",
@@ -118,7 +238,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Anyone may borrow books from the public library.",
     "exampleOpposite": "They reserved a private room for the family dinner.",
-    "usageTip": "Use \"public\" for shared spaces and \"private\" for restricted access."
+    "usageTip": "Use \"public\" for shared spaces and \"private\" for restricted access.",
+    "wordMeaning": "Open to or shared by all members of a community.",
+    "oppositeMeaning": "For the use of one person or a specific group only.",
+    "wordPronunciation": "/ˈpʌb.lɪk/",
+    "oppositePronunciation": "/ˈpraɪ.vət/",
+    "wordSynonyms": [
+      "communal",
+      "shared"
+    ],
+    "oppositeSynonyms": [
+      "personal",
+      "exclusive"
+    ]
   },
   {
     "id": "pair_012",
@@ -129,7 +261,19 @@
     "difficulty": "intermediate",
     "exampleWord": "The baker pulled fresh loaves straight from the oven.",
     "exampleOpposite": "Bread left uncovered on the counter becomes stale quickly.",
-    "usageTip": "Often describes food, air, and even ideas."
+    "usageTip": "Often describes food, air, and even ideas.",
+    "wordMeaning": "Recently made, picked, or obtained; not old.",
+    "oppositeMeaning": "No longer fresh; dry, old, or unpleasant from age.",
+    "wordPronunciation": "/freʃ/",
+    "oppositePronunciation": "/steɪl/",
+    "wordSynonyms": [
+      "new",
+      "crisp"
+    ],
+    "oppositeSynonyms": [
+      "old",
+      "musty"
+    ]
   },
   {
     "id": "pair_013",
@@ -140,7 +284,19 @@
     "difficulty": "beginner",
     "exampleWord": "Keeping a tidy desk makes it easier to focus.",
     "exampleOpposite": "His backpack was messy with crumpled papers inside.",
-    "usageTip": "\"Neat\" is a close synonym for \"tidy\"."
+    "usageTip": "\"Neat\" is a close synonym for \"tidy\".",
+    "wordMeaning": "Arranged neatly and in good order.",
+    "oppositeMeaning": "Untidy, cluttered, or lacking order.",
+    "wordPronunciation": "/ˈtaɪ.di/",
+    "oppositePronunciation": "/ˈmes.i/",
+    "wordSynonyms": [
+      "neat",
+      "orderly"
+    ],
+    "oppositeSynonyms": [
+      "cluttered",
+      "untidy"
+    ]
   },
   {
     "id": "pair_014",
@@ -151,7 +307,19 @@
     "difficulty": "beginner",
     "exampleWord": "Regular watering keeps the houseplants alive.",
     "exampleOpposite": "We trimmed the dead branches off the oak tree.",
-    "usageTip": "Use \"alive\" after a linking verb rather than before a noun."
+    "usageTip": "Use \"alive\" after a linking verb rather than before a noun.",
+    "wordMeaning": "Living; not dead; full of life.",
+    "oppositeMeaning": "No longer alive; without life.",
+    "wordPronunciation": "/əˈlaɪv/",
+    "oppositePronunciation": "/ded/",
+    "wordSynonyms": [
+      "living",
+      "active"
+    ],
+    "oppositeSynonyms": [
+      "lifeless",
+      "deceased"
+    ]
   },
   {
     "id": "pair_015",
@@ -162,7 +330,19 @@
     "difficulty": "beginner",
     "exampleWord": "The married couple celebrated their tenth anniversary.",
     "exampleOpposite": "Forms often ask whether you are single or married.",
-    "usageTip": "Standard terms for marital status on official forms."
+    "usageTip": "Standard terms for marital status on official forms.",
+    "wordMeaning": "Having a husband or wife.",
+    "oppositeMeaning": "Not married; having no spouse.",
+    "wordPronunciation": "/ˈmær.id/",
+    "oppositePronunciation": "/ˈsɪŋ.ɡəl/",
+    "wordSynonyms": [
+      "wedded",
+      "coupled"
+    ],
+    "oppositeSynonyms": [
+      "unmarried",
+      "solo"
+    ]
   },
   {
     "id": "pair_016",
@@ -173,7 +353,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Every guest brought a small dish to share.",
     "exampleOpposite": "The host greeted everyone warmly at the front door.",
-    "usageTip": "A \"guest\" visits; a \"host\" welcomes and entertains."
+    "usageTip": "A \"guest\" visits; a \"host\" welcomes and entertains.",
+    "wordMeaning": "A person invited to visit or stay somewhere.",
+    "oppositeMeaning": "A person who receives or entertains guests.",
+    "wordPronunciation": "/ɡest/",
+    "oppositePronunciation": "/həʊst/",
+    "wordSynonyms": [
+      "visitor",
+      "invitee"
+    ],
+    "oppositeSynonyms": [
+      "entertainer",
+      "keeper"
+    ]
   },
   {
     "id": "pair_017",
@@ -184,7 +376,19 @@
     "difficulty": "beginner",
     "exampleWord": "Meet me beside the main entrance of the station.",
     "exampleOpposite": "Follow the green signs toward the nearest exit.",
-    "usageTip": "Look for these two words on signs inside public buildings."
+    "usageTip": "Look for these two words on signs inside public buildings.",
+    "wordMeaning": "A doorway, gate, or opening by which you enter a place.",
+    "oppositeMeaning": "A way out of a building, room, or area.",
+    "wordPronunciation": "/ˈen.trəns/",
+    "oppositePronunciation": "/ˈek.sɪt/",
+    "wordSynonyms": [
+      "doorway",
+      "entry"
+    ],
+    "oppositeSynonyms": [
+      "outlet",
+      "way out"
+    ]
   },
   {
     "id": "pair_018",
@@ -195,7 +399,19 @@
     "difficulty": "intermediate",
     "exampleWord": "We sampled honey produced by a local farmer.",
     "exampleOpposite": "She enjoys learning about foreign customs when traveling.",
-    "usageTip": "\"Local\" means nearby or native; \"foreign\" means from another country."
+    "usageTip": "\"Local\" means nearby or native; \"foreign\" means from another country.",
+    "wordMeaning": "Relating to a nearby area or neighborhood.",
+    "oppositeMeaning": "Coming from or belonging to another country.",
+    "wordPronunciation": "/ˈləʊ.kəl/",
+    "oppositePronunciation": "/ˈfɒr.ən/",
+    "wordSynonyms": [
+      "regional",
+      "nearby"
+    ],
+    "oppositeSynonyms": [
+      "overseas",
+      "external"
+    ]
   },
   {
     "id": "pair_019",
@@ -206,7 +422,19 @@
     "difficulty": "intermediate",
     "exampleWord": "She was generous with her time and helped every student.",
     "exampleOpposite": "He made a selfish choice and refused to share the notes.",
-    "usageTip": "Use \"generous\" for willingness to give time, help, or money."
+    "usageTip": "Use \"generous\" for willingness to give time, help, or money.",
+    "wordMeaning": "Willing to give or share freely without expecting return.",
+    "oppositeMeaning": "Thinking only of oneself without concern for others.",
+    "wordPronunciation": "/ˈdʒen.ər.əs/",
+    "oppositePronunciation": "/ˈsel.fɪʃ/",
+    "wordSynonyms": [
+      "giving",
+      "charitable"
+    ],
+    "oppositeSynonyms": [
+      "greedy",
+      "self-centered"
+    ]
   },
   {
     "id": "pair_020",
@@ -217,7 +445,19 @@
     "difficulty": "beginner",
     "exampleWord": "She felt happy when her sister returned home.",
     "exampleOpposite": "The ending of the movie made everyone a little sad.",
-    "usageTip": "Try \"delighted\" or \"downcast\" for richer writing later."
+    "usageTip": "Try \"delighted\" or \"downcast\" for richer writing later.",
+    "wordMeaning": "Feeling or showing pleasure, joy, or contentment.",
+    "oppositeMeaning": "Feeling or showing sorrow or unhappiness.",
+    "wordPronunciation": "/ˈhæp.i/",
+    "oppositePronunciation": "/sæd/",
+    "wordSynonyms": [
+      "glad",
+      "cheerful"
+    ],
+    "oppositeSynonyms": [
+      "unhappy",
+      "sorrowful"
+    ]
   },
   {
     "id": "pair_021",
@@ -228,7 +468,19 @@
     "difficulty": "intermediate",
     "exampleWord": "It was brave to speak honestly in front of the crowd.",
     "exampleOpposite": "Blaming a teammate for your own mistake is cowardly.",
-    "usageTip": "Notice \"cowardly\" ends in -ly even though it is an adjective."
+    "usageTip": "Notice \"cowardly\" ends in -ly even though it is an adjective.",
+    "wordMeaning": "Ready to face danger, fear, or difficult situations.",
+    "oppositeMeaning": "Lacking courage; easily frightened by danger.",
+    "wordPronunciation": "/breɪv/",
+    "oppositePronunciation": "/ˈkaʊ.əd.li/",
+    "wordSynonyms": [
+      "courageous",
+      "bold"
+    ],
+    "oppositeSynonyms": [
+      "fearful",
+      "timid"
+    ]
   },
   {
     "id": "pair_022",
@@ -239,7 +491,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Deep breaths helped him stay calm before the speech.",
     "exampleOpposite": "She felt anxious while waiting for the exam results.",
-    "usageTip": "Use \"calm\" for peace of mind and \"anxious\" for uneasy worry."
+    "usageTip": "Use \"calm\" for peace of mind and \"anxious\" for uneasy worry.",
+    "wordMeaning": "Peaceful, steady, and free from strong worry or anger.",
+    "oppositeMeaning": "Feeling worried, nervous, or uneasy about something.",
+    "wordPronunciation": "/kɑːm/",
+    "oppositePronunciation": "/ˈæŋk.ʃəs/",
+    "wordSynonyms": [
+      "peaceful",
+      "relaxed"
+    ],
+    "oppositeSynonyms": [
+      "worried",
+      "nervous"
+    ]
   },
   {
     "id": "pair_023",
@@ -250,7 +514,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Her cheerful smile brightened the rainy morning.",
     "exampleOpposite": "He sat in a gloomy silence after losing the match.",
-    "usageTip": "Both adjectives can also describe weather or rooms."
+    "usageTip": "Both adjectives can also describe weather or rooms.",
+    "wordMeaning": "Noticeably happy, bright, and full of good spirits.",
+    "oppositeMeaning": "Dark, depressing, or causing feelings of sadness.",
+    "wordPronunciation": "/ˈtʃɪə.fəl/",
+    "oppositePronunciation": "/ˈɡluː.mi/",
+    "wordSynonyms": [
+      "upbeat",
+      "merry"
+    ],
+    "oppositeSynonyms": [
+      "bleak",
+      "dismal"
+    ]
   },
   {
     "id": "pair_024",
@@ -261,7 +537,19 @@
     "difficulty": "beginner",
     "exampleWord": "Practice made her confident when speaking English.",
     "exampleOpposite": "The shy student preferred writing answers on paper.",
-    "usageTip": "\"Confident\" describes self-assurance; \"shy\" describes hesitation around others."
+    "usageTip": "\"Confident\" describes self-assurance; \"shy\" describes hesitation around others.",
+    "wordMeaning": "Sure of oneself and one's abilities.",
+    "oppositeMeaning": "Nervous or timid in the company of other people.",
+    "wordPronunciation": "/ˈkɒn.fɪ.dənt/",
+    "oppositePronunciation": "/ʃaɪ/",
+    "wordSynonyms": [
+      "assured",
+      "self-reliant"
+    ],
+    "oppositeSynonyms": [
+      "timid",
+      "reserved"
+    ]
   },
   {
     "id": "pair_025",
@@ -272,7 +560,19 @@
     "difficulty": "beginner",
     "exampleWord": "Teasing a younger child is cruel and unfair.",
     "exampleOpposite": "It was kind of him to carry the heavy box upstairs.",
-    "usageTip": "Remember \"kind\" can also be a noun meaning \"type\"."
+    "usageTip": "Remember \"kind\" can also be a noun meaning \"type\".",
+    "wordMeaning": "Willfully causing pain or suffering to others.",
+    "oppositeMeaning": "Gentle, helpful, and caring toward others.",
+    "wordPronunciation": "/ˈkruː.əl/",
+    "oppositePronunciation": "/kaɪnd/",
+    "wordSynonyms": [
+      "harsh",
+      "unkind"
+    ],
+    "oppositeSynonyms": [
+      "caring",
+      "gentle"
+    ]
   },
   {
     "id": "pair_026",
@@ -283,7 +583,19 @@
     "difficulty": "advanced",
     "exampleWord": "The team was enthusiastic about starting the new project.",
     "exampleOpposite": "She was reluctant to leave before finishing her work.",
-    "usageTip": "Pair \"reluctant\" with \"to + verb\" (e.g., reluctant to agree)."
+    "usageTip": "Pair \"reluctant\" with \"to + verb\" (e.g., reluctant to agree).",
+    "wordMeaning": "Showing intense and eager interest or enjoyment.",
+    "oppositeMeaning": "Unwilling or hesitant to do something.",
+    "wordPronunciation": "/ɪnˌθjuː.ziˈæs.tɪk/",
+    "oppositePronunciation": "/rɪˈlʌk.tənt/",
+    "wordSynonyms": [
+      "eager",
+      "passionate"
+    ],
+    "oppositeSynonyms": [
+      "hesitant",
+      "unwilling"
+    ]
   },
   {
     "id": "pair_027",
@@ -294,7 +606,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Our new neighbors were friendly from the very first day.",
     "exampleOpposite": "The debate turned hostile when both sides shouted.",
-    "usageTip": "\"Hostile\" describes strong unfriendliness or opposition."
+    "usageTip": "\"Hostile\" describes strong unfriendliness or opposition.",
+    "wordMeaning": "Kind, pleasant, and showing goodwill to others.",
+    "oppositeMeaning": "Showing opposition, anger, or unfriendliness.",
+    "wordPronunciation": "/ˈfrend.li/",
+    "oppositePronunciation": "/ˈhɒs.taɪl/",
+    "wordSynonyms": [
+      "warm",
+      "welcoming"
+    ],
+    "oppositeSynonyms": [
+      "antagonistic",
+      "unfriendly"
+    ]
   },
   {
     "id": "pair_028",
@@ -305,7 +629,19 @@
     "difficulty": "intermediate",
     "exampleWord": "I am grateful for all your patient feedback.",
     "exampleOpposite": "Ignoring a helpful gift can seem ungrateful.",
-    "usageTip": "The prefix \"un-\" forms the exact antonym here."
+    "usageTip": "The prefix \"un-\" forms the exact antonym here.",
+    "wordMeaning": "Feeling or showing appreciation for kindness received.",
+    "oppositeMeaning": "Not feeling or showing thankfulness for help or gifts.",
+    "wordPronunciation": "/ˈɡreɪt.fəl/",
+    "oppositePronunciation": "/ʌnˈɡreɪt.fəl/",
+    "wordSynonyms": [
+      "thankful",
+      "appreciative"
+    ],
+    "oppositeSynonyms": [
+      "unthankful",
+      "indifferent"
+    ]
   },
   {
     "id": "pair_029",
@@ -316,7 +652,19 @@
     "difficulty": "beginner",
     "exampleWord": "An honest answer earns trust faster than excuses.",
     "exampleOpposite": "Changing the test score was a dishonest act.",
-    "usageTip": "The \"h\" in \"honest\" is silent, so use \"an honest\"."
+    "usageTip": "The \"h\" in \"honest\" is silent, so use \"an honest\".",
+    "wordMeaning": "Truthful, sincere, and free from deceit.",
+    "oppositeMeaning": "Likely to lie, cheat, or deceive others.",
+    "wordPronunciation": "/ˈɒn.ɪst/",
+    "oppositePronunciation": "/dɪsˈɒn.ɪst/",
+    "wordSynonyms": [
+      "truthful",
+      "sincere"
+    ],
+    "oppositeSynonyms": [
+      "deceitful",
+      "untruthful"
+    ]
   },
   {
     "id": "pair_030",
@@ -327,7 +675,19 @@
     "difficulty": "intermediate",
     "exampleWord": "They remained hopeful that the weather would clear up.",
     "exampleOpposite": "Without a map, the task felt almost hopeless.",
-    "usageTip": "Suffixes \"-ful\" and \"-less\" often create natural opposite pairs."
+    "usageTip": "Suffixes \"-ful\" and \"-less\" often create natural opposite pairs.",
+    "wordMeaning": "Feeling optimistic and expecting good things to happen.",
+    "oppositeMeaning": "Feeling or causing despair, with no expectation of success.",
+    "wordPronunciation": "/ˈhəʊp.fəl/",
+    "oppositePronunciation": "/ˈhəʊp.ləs/",
+    "wordSynonyms": [
+      "optimistic",
+      "encouraged"
+    ],
+    "oppositeSynonyms": [
+      "despairing",
+      "bleak"
+    ]
   },
   {
     "id": "pair_031",
@@ -338,7 +698,19 @@
     "difficulty": "advanced",
     "exampleWord": "Despite winning first prize, he stayed humble.",
     "exampleOpposite": "Her arrogant remarks annoyed the rest of the group.",
-    "usageTip": "\"Humble\" shows modesty; \"arrogant\" shows excessive pride."
+    "usageTip": "\"Humble\" shows modesty; \"arrogant\" shows excessive pride.",
+    "wordMeaning": "Modest and not thinking of oneself as better than others.",
+    "oppositeMeaning": "Having an exaggerated sense of one's own importance.",
+    "wordPronunciation": "/ˈhʌm.bəl/",
+    "oppositePronunciation": "/ˈær.ə.ɡənt/",
+    "wordSynonyms": [
+      "modest",
+      "unassuming"
+    ],
+    "oppositeSynonyms": [
+      "boastful",
+      "proud"
+    ]
   },
   {
     "id": "pair_032",
@@ -349,7 +721,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Music filled the hall with a joyful mood.",
     "exampleOpposite": "A bad cold left him feeling miserable all weekend.",
-    "usageTip": "Use \"miserable\" for strong unhappiness or discomfort."
+    "usageTip": "Use \"miserable\" for strong unhappiness or discomfort.",
+    "wordMeaning": "Feeling, expressing, or causing great happiness.",
+    "oppositeMeaning": "Very unhappy, uncomfortable, or wretched.",
+    "wordPronunciation": "/ˈdʒɔɪ.fəl/",
+    "oppositePronunciation": "/ˈmɪz.ər.ə.bəl/",
+    "wordSynonyms": [
+      "delighted",
+      "gleeful"
+    ],
+    "oppositeSynonyms": [
+      "wretched",
+      "gloomy"
+    ]
   },
   {
     "id": "pair_033",
@@ -360,7 +744,19 @@
     "difficulty": "advanced",
     "exampleWord": "She stays optimistic even during difficult weeks.",
     "exampleOpposite": "A pessimistic view expects the worst outcome first.",
-    "usageTip": "Optimistic expects good results; pessimistic expects poor ones."
+    "usageTip": "Optimistic expects good results; pessimistic expects poor ones.",
+    "wordMeaning": "Hopeful and confident about the future.",
+    "oppositeMeaning": "Tending to expect the worst possible outcome.",
+    "wordPronunciation": "/ˌɒp.tɪˈmɪs.tɪk/",
+    "oppositePronunciation": "/ˌpes.ɪˈmɪs.tɪk/",
+    "wordSynonyms": [
+      "positive",
+      "hopeful"
+    ],
+    "oppositeSynonyms": [
+      "negative",
+      "cynical"
+    ]
   },
   {
     "id": "pair_034",
@@ -371,7 +767,19 @@
     "difficulty": "intermediate",
     "exampleWord": "The teacher was patient while explaining the rules again.",
     "exampleOpposite": "Crowds grow impatient when a bus arrives late.",
-    "usageTip": "Use prefix \"im-\" before words starting with \"p\"."
+    "usageTip": "Use prefix \"im-\" before words starting with \"p\".",
+    "wordMeaning": "Able to wait calmly without getting annoyed.",
+    "oppositeMeaning": "Restless or easily annoyed when forced to wait.",
+    "wordPronunciation": "/ˈpeɪ.ʃənt/",
+    "oppositePronunciation": "/ɪmˈpeɪ.ʃənt/",
+    "wordSynonyms": [
+      "tolerant",
+      "composed"
+    ],
+    "oppositeSynonyms": [
+      "restless",
+      "eager"
+    ]
   },
   {
     "id": "pair_035",
@@ -382,7 +790,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Her parents felt proud when she graduated with honors.",
     "exampleOpposite": "He felt ashamed after realizing he had lied.",
-    "usageTip": "Pair \"proud\" with \"of\" and \"ashamed\" with \"of\"."
+    "usageTip": "Pair \"proud\" with \"of\" and \"ashamed\" with \"of\".",
+    "wordMeaning": "Feeling deep satisfaction from achievements or qualities.",
+    "oppositeMeaning": "Feeling embarrassed or guilty about a mistake or flaw.",
+    "wordPronunciation": "/praʊd/",
+    "oppositePronunciation": "/əˈʃeɪmd/",
+    "wordSynonyms": [
+      "pleased",
+      "honored"
+    ],
+    "oppositeSynonyms": [
+      "embarrassed",
+      "guilty"
+    ]
   },
   {
     "id": "pair_036",
@@ -393,7 +813,19 @@
     "difficulty": "beginner",
     "exampleWord": "The meeting required a serious discussion about safety.",
     "exampleOpposite": "The puppy stayed in a playful mood all afternoon.",
-    "usageTip": "\"Playful\" describes lighthearted, fun energy."
+    "usageTip": "\"Playful\" describes lighthearted, fun energy.",
+    "wordMeaning": "Thoughtful, earnest, and not joking or lighthearted.",
+    "oppositeMeaning": "Full of fun, energy, and lighthearted amusement.",
+    "wordPronunciation": "/ˈsɪə.ri.əs/",
+    "oppositePronunciation": "/ˈpleɪ.fəl/",
+    "wordSynonyms": [
+      "earnest",
+      "grave"
+    ],
+    "oppositeSynonyms": [
+      "lively",
+      "joking"
+    ]
   },
   {
     "id": "pair_037",
@@ -404,7 +836,19 @@
     "difficulty": "beginner",
     "exampleWord": "The morning sun filled the room with bright light.",
     "exampleOpposite": "We switched to a dim lamp before going to sleep.",
-    "usageTip": "\"Dim\" describes soft or low light, while \"bright\" describes strong light."
+    "usageTip": "\"Dim\" describes soft or low light, while \"bright\" describes strong light.",
+    "wordMeaning": "Giving out or reflecting a lot of light.",
+    "oppositeMeaning": "Not shining brightly; softly or poorly lit.",
+    "wordPronunciation": "/braɪt/",
+    "oppositePronunciation": "/dɪm/",
+    "wordSynonyms": [
+      "radiant",
+      "luminous"
+    ],
+    "oppositeSynonyms": [
+      "faint",
+      "dull"
+    ]
   },
   {
     "id": "pair_038",
@@ -415,7 +859,19 @@
     "difficulty": "beginner",
     "exampleWord": "A glass of cold water felt refreshing after the run.",
     "exampleOpposite": "Be careful because the soup is still very hot.",
-    "usageTip": "Core temperature pair; use \"cool\" and \"warm\" for milder feelings."
+    "usageTip": "Core temperature pair; use \"cool\" and \"warm\" for milder feelings.",
+    "wordMeaning": "Having a low temperature; lacking warmth.",
+    "oppositeMeaning": "Having a high temperature; generating heat.",
+    "wordPronunciation": "/kəʊld/",
+    "oppositePronunciation": "/hɒt/",
+    "wordSynonyms": [
+      "chilly",
+      "icy"
+    ],
+    "oppositeSynonyms": [
+      "boiling",
+      "heated"
+    ]
   },
   {
     "id": "pair_039",
@@ -426,7 +882,19 @@
     "difficulty": "beginner",
     "exampleWord": "The forest trail becomes dark right after sunset.",
     "exampleOpposite": "We painted the study a light shade of blue.",
-    "usageTip": "Works for both brightness and color tones."
+    "usageTip": "Works for both brightness and color tones.",
+    "wordMeaning": "With little or no light; deep in color.",
+    "oppositeMeaning": "Bright and well lit; pale in color.",
+    "wordPronunciation": "/dɑːk/",
+    "oppositePronunciation": "/laɪt/",
+    "wordSynonyms": [
+      "dim",
+      "shadowy"
+    ],
+    "oppositeSynonyms": [
+      "bright",
+      "pale"
+    ]
   },
   {
     "id": "pair_040",
@@ -437,7 +905,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Only strong swimmers should enter the deep end.",
     "exampleOpposite": "Children splashed happily in the shallow stream.",
-    "usageTip": "Also describes thinking: a deep idea versus a shallow comment."
+    "usageTip": "Also describes thinking: a deep idea versus a shallow comment.",
+    "wordMeaning": "Extending far down from the top or surface.",
+    "oppositeMeaning": "Of little depth; not far from the surface to the bottom.",
+    "wordPronunciation": "/diːp/",
+    "oppositePronunciation": "/ˈʃæl.əʊ/",
+    "wordSynonyms": [
+      "profound",
+      "bottomless"
+    ],
+    "oppositeSynonyms": [
+      "surface",
+      "slight"
+    ]
   },
   {
     "id": "pair_041",
@@ -448,7 +928,19 @@
     "difficulty": "beginner",
     "exampleWord": "Keep the matches in a dry pocket during the hike.",
     "exampleOpposite": "My umbrella was wet after walking through the storm.",
-    "usageTip": "\"Dry\" also functions as a verb meaning to remove moisture."
+    "usageTip": "\"Dry\" also functions as a verb meaning to remove moisture.",
+    "wordMeaning": "Free from moisture or liquid; not wet.",
+    "oppositeMeaning": "Covered or soaked with water or another liquid.",
+    "wordPronunciation": "/draɪ/",
+    "oppositePronunciation": "/wet/",
+    "wordSynonyms": [
+      "arid",
+      "parched"
+    ],
+    "oppositeSynonyms": [
+      "damp",
+      "soaked"
+    ]
   },
   {
     "id": "pair_042",
@@ -459,7 +951,19 @@
     "difficulty": "beginner",
     "exampleWord": "Lakes freeze when winter temperatures stay below zero.",
     "exampleOpposite": "The snow began to melt under the afternoon sun.",
-    "usageTip": "Freeze changes liquid to solid; melt changes solid to liquid."
+    "usageTip": "Freeze changes liquid to solid; melt changes solid to liquid.",
+    "wordMeaning": "To turn from liquid into ice or a solid from cold.",
+    "oppositeMeaning": "To change from a solid into a liquid by heating.",
+    "wordPronunciation": "/friːz/",
+    "oppositePronunciation": "/melt/",
+    "wordSynonyms": [
+      "chill",
+      "solidify"
+    ],
+    "oppositeSynonyms": [
+      "thaw",
+      "dissolve"
+    ]
   },
   {
     "id": "pair_043",
@@ -470,7 +974,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Snow covered the highest peak of the mountain range.",
     "exampleOpposite": "A peaceful village rested in the green valley below.",
-    "usageTip": "Useful both for landforms and for high/low points on a chart."
+    "usageTip": "Useful both for landforms and for high/low points on a chart.",
+    "wordMeaning": "The pointed top of a mountain or highest level.",
+    "oppositeMeaning": "A low area of land between hills or mountains.",
+    "wordPronunciation": "/piːk/",
+    "oppositePronunciation": "/ˈvæl.i/",
+    "wordSynonyms": [
+      "summit",
+      "crest"
+    ],
+    "oppositeSynonyms": [
+      "hollow",
+      "basin"
+    ]
   },
   {
     "id": "pair_044",
@@ -481,7 +997,19 @@
     "difficulty": "beginner",
     "exampleWord": "Eagles build nests high on rocky cliffs.",
     "exampleOpposite": "The river runs low during late summer.",
-    "usageTip": "Describes height, levels, prices, and sound pitch."
+    "usageTip": "Describes height, levels, prices, and sound pitch.",
+    "wordMeaning": "Extending far upward; above average in level.",
+    "oppositeMeaning": "Close to the ground or below average in level.",
+    "wordPronunciation": "/haɪ/",
+    "oppositePronunciation": "/ləʊ/",
+    "wordSynonyms": [
+      "tall",
+      "elevated"
+    ],
+    "oppositeSynonyms": [
+      "short",
+      "deep"
+    ]
   },
   {
     "id": "pair_045",
@@ -492,7 +1020,19 @@
     "difficulty": "intermediate",
     "exampleWord": "We spotted a wild fox crossing the meadow.",
     "exampleOpposite": "The rescued parrot grew calm and tame over time.",
-    "usageTip": "Use \"wild\" for untamed nature and \"tame\" for gentle animals."
+    "usageTip": "Use \"wild\" for untamed nature and \"tame\" for gentle animals.",
+    "wordMeaning": "Living in nature without human control; untamed.",
+    "oppositeMeaning": "Gentle and accustomed to living with humans.",
+    "wordPronunciation": "/waɪld/",
+    "oppositePronunciation": "/teɪm/",
+    "wordSynonyms": [
+      "untamed",
+      "fierce"
+    ],
+    "oppositeSynonyms": [
+      "domesticated",
+      "gentle"
+    ]
   },
   {
     "id": "pair_046",
@@ -503,7 +1043,19 @@
     "difficulty": "beginner",
     "exampleWord": "A loud clap of thunder startled the birds.",
     "exampleOpposite": "The woods feel quiet right after sunrise.",
-    "usageTip": "Do not confuse spelling of \"quiet\" (silent) with \"quite\" (fairly)."
+    "usageTip": "Do not confuse spelling of \"quiet\" (silent) with \"quite\" (fairly).",
+    "wordMeaning": "Producing a great deal of sound or volume.",
+    "oppositeMeaning": "Making little or no noise; peaceful.",
+    "wordPronunciation": "/laʊd/",
+    "oppositePronunciation": "/ˈkwaɪ.ət/",
+    "wordSynonyms": [
+      "noisy",
+      "booming"
+    ],
+    "oppositeSynonyms": [
+      "silent",
+      "calm"
+    ]
   },
   {
     "id": "pair_047",
@@ -514,7 +1066,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Sunlight is the best source of natural warmth.",
     "exampleOpposite": "The drink contains no artificial flavors or dyes.",
-    "usageTip": "\"Artificial\" means human-made rather than occurring in nature."
+    "usageTip": "\"Artificial\" means human-made rather than occurring in nature.",
+    "wordMeaning": "Existing in or caused by nature; not human-made.",
+    "oppositeMeaning": "Made or produced by humans rather than nature.",
+    "wordPronunciation": "/ˈnætʃ.ər.əl/",
+    "oppositePronunciation": "/ˌɑː.tɪˈfɪʃ.əl/",
+    "wordSynonyms": [
+      "organic",
+      "genuine"
+    ],
+    "oppositeSynonyms": [
+      "synthetic",
+      "man-made"
+    ]
   },
   {
     "id": "pair_048",
@@ -525,7 +1089,19 @@
     "difficulty": "beginner",
     "exampleWord": "Carrots taste crisp whether raw or steamed.",
     "exampleOpposite": "Store cooked rice in the fridge right after dinner.",
-    "usageTip": "Use \"raw\" for food not yet prepared with heat."
+    "usageTip": "Use \"raw\" for food not yet prepared with heat.",
+    "wordMeaning": "Uncooked; in its natural, unprepared state.",
+    "oppositeMeaning": "Prepared for eating by applying heat.",
+    "wordPronunciation": "/rɔː/",
+    "oppositePronunciation": "/kʊkt/",
+    "wordSynonyms": [
+      "uncooked",
+      "fresh"
+    ],
+    "oppositeSynonyms": [
+      "baked",
+      "prepared"
+    ]
   },
   {
     "id": "pair_049",
@@ -536,7 +1112,19 @@
     "difficulty": "beginner",
     "exampleWord": "Tree bark feels rough when you touch it.",
     "exampleOpposite": "River stones turn smooth after years in moving water.",
-    "usageTip": "Also describes seas, roads, and even drafts of writing."
+    "usageTip": "Also describes seas, roads, and even drafts of writing.",
+    "wordMeaning": "Having an uneven, bumpy, or scratchy surface.",
+    "oppositeMeaning": "Having an even, flat, and gentle surface.",
+    "wordPronunciation": "/rʌf/",
+    "oppositePronunciation": "/smuːð/",
+    "wordSynonyms": [
+      "coarse",
+      "bumpy"
+    ],
+    "oppositeSynonyms": [
+      "flat",
+      "silky"
+    ]
   },
   {
     "id": "pair_050",
@@ -547,7 +1135,19 @@
     "difficulty": "beginner",
     "exampleWord": "Ice is the solid form of pure water.",
     "exampleOpposite": "Oil remains liquid at normal room temperature.",
-    "usageTip": "Key science pair describing states of matter."
+    "usageTip": "Key science pair describing states of matter.",
+    "wordMeaning": "Firm and stable in shape; not liquid or gas.",
+    "oppositeMeaning": "Flowing freely like water; having no fixed shape.",
+    "wordPronunciation": "/ˈsɒl.ɪd/",
+    "oppositePronunciation": "/ˈlɪk.wɪd/",
+    "wordSynonyms": [
+      "firm",
+      "hard"
+    ],
+    "oppositeSynonyms": [
+      "fluid",
+      "runny"
+    ]
   },
   {
     "id": "pair_051",
@@ -558,7 +1158,19 @@
     "difficulty": "beginner",
     "exampleWord": "Saturday looks sunny, perfect for a picnic.",
     "exampleOpposite": "The sky stayed cloudy all morning with cool breezes.",
-    "usageTip": "Everyday weather adjectives ending in \"-y\"."
+    "usageTip": "Everyday weather adjectives ending in \"-y\".",
+    "wordMeaning": "Bright with sunlight; having clear skies.",
+    "oppositeMeaning": "Covered with clouds; lacking direct sunlight.",
+    "wordPronunciation": "/ˈsʌn.i/",
+    "oppositePronunciation": "/ˈklaʊ.di/",
+    "wordSynonyms": [
+      "bright",
+      "clear"
+    ],
+    "oppositeSynonyms": [
+      "overcast",
+      "gray"
+    ]
   },
   {
     "id": "pair_052",
@@ -569,7 +1181,19 @@
     "difficulty": "beginner",
     "exampleWord": "Ripe mangoes taste naturally sweet and juicy.",
     "exampleOpposite": "Unsweetened dark chocolate has a rich, bitter taste.",
-    "usageTip": "Contrast with \"sour\" as well when talking about citrus fruit."
+    "usageTip": "Contrast with \"sour\" as well when talking about citrus fruit.",
+    "wordMeaning": "Having a pleasant taste like sugar or honey.",
+    "oppositeMeaning": "Having a sharp, pungent taste that is not sweet.",
+    "wordPronunciation": "/swiːt/",
+    "oppositePronunciation": "/ˈbɪt.ə/",
+    "wordSynonyms": [
+      "sugary",
+      "pleasant"
+    ],
+    "oppositeSynonyms": [
+      "sharp",
+      "acrid"
+    ]
   },
   {
     "id": "pair_053",
@@ -580,7 +1204,19 @@
     "difficulty": "beginner",
     "exampleWord": "A warm blanket makes winter nights comfortable.",
     "exampleOpposite": "Wear a light scarf on cool autumn evenings.",
-    "usageTip": "Milder than \"hot\" and \"cold\" for pleasant temperatures."
+    "usageTip": "Milder than \"hot\" and \"cold\" for pleasant temperatures.",
+    "wordMeaning": "At a comfortably high temperature.",
+    "oppositeMeaning": "At a pleasantly low or slightly chilly temperature.",
+    "wordPronunciation": "/wɔːm/",
+    "oppositePronunciation": "/kuːl/",
+    "wordSynonyms": [
+      "cozy",
+      "toasty"
+    ],
+    "oppositeSynonyms": [
+      "chilly",
+      "crisp"
+    ]
   },
   {
     "id": "pair_054",
@@ -591,7 +1227,19 @@
     "difficulty": "beginner",
     "exampleWord": "A wide river winds slowly across the plain.",
     "exampleOpposite": "Only one bike can pass along the narrow path.",
-    "usageTip": "Use this pair for roads, rivers, doorways, and ranges."
+    "usageTip": "Use this pair for roads, rivers, doorways, and ranges.",
+    "wordMeaning": "Having a large distance from one side to the other.",
+    "oppositeMeaning": "Of small width in comparison to length.",
+    "wordPronunciation": "/waɪd/",
+    "oppositePronunciation": "/ˈnær.əʊ/",
+    "wordSynonyms": [
+      "broad",
+      "spacious"
+    ],
+    "oppositeSynonyms": [
+      "slim",
+      "tight"
+    ]
   },
   {
     "id": "pair_055",
@@ -602,7 +1250,19 @@
     "difficulty": "intermediate",
     "exampleWord": "The puzzle looked complex at first glance.",
     "exampleOpposite": "A simple diagram made the concept easy to remember.",
-    "usageTip": "Contrast \"complex\" (many parts) with \"simple\" (easy to follow)."
+    "usageTip": "Contrast \"complex\" (many parts) with \"simple\" (easy to follow).",
+    "wordMeaning": "Consisting of many connected parts; not easy to understand.",
+    "oppositeMeaning": "Easy to understand, do, or use; not complicated.",
+    "wordPronunciation": "/ˈkɒm.pleks/",
+    "oppositePronunciation": "/ˈsɪm.pəl/",
+    "wordSynonyms": [
+      "complicated",
+      "intricate"
+    ],
+    "oppositeSynonyms": [
+      "easy",
+      "plain"
+    ]
   },
   {
     "id": "pair_056",
@@ -613,7 +1273,19 @@
     "difficulty": "beginner",
     "exampleWord": "Two students were absent because of the flu.",
     "exampleOpposite": "Every member was present for the morning briefing.",
-    "usageTip": "Common attendance words; pronounce PRE-sent for the adjective."
+    "usageTip": "Common attendance words; pronounce PRE-sent for the adjective.",
+    "wordMeaning": "Not present in a place or event.",
+    "oppositeMeaning": "Being in a particular place; attending.",
+    "wordPronunciation": "/ˈæb.sənt/",
+    "oppositePronunciation": "/ˈprez.ənt/",
+    "wordSynonyms": [
+      "missing",
+      "away"
+    ],
+    "oppositeSynonyms": [
+      "attending",
+      "here"
+    ]
   },
   {
     "id": "pair_057",
@@ -624,7 +1296,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Double-checking numbers ensures an accurate report.",
     "exampleOpposite": "An inaccurate map can send travelers the wrong way.",
-    "usageTip": "Prefix \"in-\" negates \"accurate\" cleanly."
+    "usageTip": "Prefix \"in-\" negates \"accurate\" cleanly.",
+    "wordMeaning": "Correct and exact in every detail.",
+    "oppositeMeaning": "Not exact, correct, or true.",
+    "wordPronunciation": "/ˈæk.jər.ət/",
+    "oppositePronunciation": "/ɪnˈæk.jər.ət/",
+    "wordSynonyms": [
+      "precise",
+      "exact"
+    ],
+    "oppositeSynonyms": [
+      "wrong",
+      "flawed"
+    ]
   },
   {
     "id": "pair_058",
@@ -635,7 +1319,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Active participation helps you learn faster in class.",
     "exampleOpposite": "Passive listening alone rarely builds strong recall.",
-    "usageTip": "Also used in grammar: active voice versus passive voice."
+    "usageTip": "Also used in grammar: active voice versus passive voice.",
+    "wordMeaning": "Taking part in action or movement; engaged.",
+    "oppositeMeaning": "Accepting things without taking action or responding.",
+    "wordPronunciation": "/ˈæk.tɪv/",
+    "oppositePronunciation": "/ˈpæs.ɪv/",
+    "wordSynonyms": [
+      "energetic",
+      "engaged"
+    ],
+    "oppositeSynonyms": [
+      "inactive",
+      "idle"
+    ]
   },
   {
     "id": "pair_059",
@@ -646,7 +1342,19 @@
     "difficulty": "advanced",
     "exampleWord": "An amateur photographer captured the stunning sunset.",
     "exampleOpposite": "They hired a professional designer for the brand logo.",
-    "usageTip": "Amateurs do it for interest; professionals do it as paid work."
+    "usageTip": "Amateurs do it for interest; professionals do it as paid work.",
+    "wordMeaning": "Doing something as a hobby rather than as a paid job.",
+    "oppositeMeaning": "Trained, skilled, and paid to do a specific job.",
+    "wordPronunciation": "/ˈæm.ə.tə/",
+    "oppositePronunciation": "/prəˈfeʃ.ən.əl/",
+    "wordSynonyms": [
+      "beginner",
+      "hobbyist"
+    ],
+    "oppositeSynonyms": [
+      "expert",
+      "specialist"
+    ]
   },
   {
     "id": "pair_060",
@@ -657,7 +1365,19 @@
     "difficulty": "beginner",
     "exampleWord": "Clear instructions save everyone valuable time.",
     "exampleOpposite": "The outdated sign was confusing for first-time visitors.",
-    "usageTip": "Use \"confusing\" for things that puzzle people; \"confused\" for feelings."
+    "usageTip": "Use \"confusing\" for things that puzzle people; \"confused\" for feelings.",
+    "wordMeaning": "Easy to perceive, understand, or interpret.",
+    "oppositeMeaning": "Difficult to understand; causing uncertainty.",
+    "wordPronunciation": "/klɪə/",
+    "oppositePronunciation": "/kənˈfjuː.zɪŋ/",
+    "wordSynonyms": [
+      "plain",
+      "obvious"
+    ],
+    "oppositeSynonyms": [
+      "unclear",
+      "puzzling"
+    ]
   },
   {
     "id": "pair_061",
@@ -668,7 +1388,19 @@
     "difficulty": "beginner",
     "exampleWord": "Spelling errors are common when typing quickly.",
     "exampleOpposite": "Seeing a snow leopard in the wild is extremely rare.",
-    "usageTip": "Helpful for describing frequency in essays and reports."
+    "usageTip": "Helpful for describing frequency in essays and reports.",
+    "wordMeaning": "Occurring, found, or done frequently.",
+    "oppositeMeaning": "Not occurring very often; unusual or uncommon.",
+    "wordPronunciation": "/ˈkɒm.ən/",
+    "oppositePronunciation": "/reə/",
+    "wordSynonyms": [
+      "frequent",
+      "usual"
+    ],
+    "oppositeSynonyms": [
+      "uncommon",
+      "scarce"
+    ]
   },
   {
     "id": "pair_062",
@@ -679,7 +1411,19 @@
     "difficulty": "beginner",
     "exampleWord": "She chose the correct antonym on every quiz question.",
     "exampleOpposite": "Review each incorrect answer to strengthen memory.",
-    "usageTip": "More formal than \"right\" and \"wrong\" in academic settings."
+    "usageTip": "More formal than \"right\" and \"wrong\" in academic settings.",
+    "wordMeaning": "Free from error; right and true.",
+    "oppositeMeaning": "Not right or true; containing a mistake.",
+    "wordPronunciation": "/kəˈrekt/",
+    "oppositePronunciation": "/ˌɪn.kəˈrekt/",
+    "wordSynonyms": [
+      "right",
+      "accurate"
+    ],
+    "oppositeSynonyms": [
+      "wrong",
+      "mistaken"
+    ]
   },
   {
     "id": "pair_063",
@@ -690,7 +1434,19 @@
     "difficulty": "beginner",
     "exampleWord": "The final chapter covered a difficult math theorem.",
     "exampleOpposite": "Warm-up exercises should feel comfortable and easy.",
-    "usageTip": "\"Hard\" is an everyday synonym for \"difficult\"."
+    "usageTip": "\"Hard\" is an everyday synonym for \"difficult\".",
+    "wordMeaning": "Needing a lot of effort or skill to do or understand.",
+    "oppositeMeaning": "Achieved without great effort; presenting few problems.",
+    "wordPronunciation": "/ˈdɪf.ɪ.kəlt/",
+    "oppositePronunciation": "/ˈiː.zi/",
+    "wordSynonyms": [
+      "hard",
+      "challenging"
+    ],
+    "oppositeSynonyms": [
+      "simple",
+      "effortless"
+    ]
   },
   {
     "id": "pair_064",
@@ -701,7 +1457,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Use formal language when writing a job application.",
     "exampleOpposite": "Informal chat works well when texting close friends.",
-    "usageTip": "Important pair for tone, writing style, and dress codes."
+    "usageTip": "Important pair for tone, writing style, and dress codes.",
+    "wordMeaning": "Following official rules, manners, or conventions.",
+    "oppositeMeaning": "Relaxed, casual, and friendly in style or tone.",
+    "wordPronunciation": "/ˈfɔː.məl/",
+    "oppositePronunciation": "/ɪnˈfɔː.məl/",
+    "wordSynonyms": [
+      "official",
+      "proper"
+    ],
+    "oppositeSynonyms": [
+      "casual",
+      "relaxed"
+    ]
   },
   {
     "id": "pair_065",
@@ -712,7 +1480,19 @@
     "difficulty": "intermediate",
     "exampleWord": "A junior engineer paired up with a mentor.",
     "exampleOpposite": "The senior editor reviewed the draft before publishing.",
-    "usageTip": "Indicates experience level or rank in schools and workplaces."
+    "usageTip": "Indicates experience level or rank in schools and workplaces.",
+    "wordMeaning": "Lower in rank, age, or level of experience.",
+    "oppositeMeaning": "Higher in rank, age, or level of experience.",
+    "wordPronunciation": "/ˈdʒuː.njə/",
+    "oppositePronunciation": "/ˈsiː.njə/",
+    "wordSynonyms": [
+      "younger",
+      "entry-level"
+    ],
+    "oppositeSynonyms": [
+      "older",
+      "experienced"
+    ]
   },
   {
     "id": "pair_066",
@@ -723,7 +1503,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Clean energy is a major topic in modern science.",
     "exampleOpposite": "Only a minor edit was needed on the final slide.",
-    "usageTip": "Highlights big importance versus small importance."
+    "usageTip": "Highlights big importance versus small importance.",
+    "wordMeaning": "Important, serious, or large in scale.",
+    "oppositeMeaning": "Less important, smaller, or less serious.",
+    "wordPronunciation": "/ˈmeɪ.dʒə/",
+    "oppositePronunciation": "/ˈmaɪ.nə/",
+    "wordSynonyms": [
+      "significant",
+      "primary"
+    ],
+    "oppositeSynonyms": [
+      "small",
+      "slight"
+    ]
   },
   {
     "id": "pair_067",
@@ -734,7 +1526,19 @@
     "difficulty": "advanced",
     "exampleWord": "Safety training is mandatory for all new lab staff.",
     "exampleOpposite": "The weekend workshop is helpful but completely optional.",
-    "usageTip": "\"Mandatory\" means required; \"optional\" means your choice."
+    "usageTip": "\"Mandatory\" means required; \"optional\" means your choice.",
+    "wordMeaning": "Required by rules or law; not a choice.",
+    "oppositeMeaning": "Available to choose, but not required.",
+    "wordPronunciation": "/ˈmæn.də.tər.i/",
+    "oppositePronunciation": "/ˈɒp.ʃən.əl/",
+    "wordSynonyms": [
+      "required",
+      "compulsory"
+    ],
+    "oppositeSynonyms": [
+      "voluntary",
+      "elective"
+    ]
   },
   {
     "id": "pair_068",
@@ -745,7 +1549,19 @@
     "difficulty": "intermediate",
     "exampleWord": "The hall allows a maximum of two hundred guests.",
     "exampleOpposite": "Practice for a minimum of ten minutes each day.",
-    "usageTip": "Works both as a noun and as an adjective before quantities."
+    "usageTip": "Works both as a noun and as an adjective before quantities.",
+    "wordMeaning": "The greatest possible amount, degree, or number.",
+    "oppositeMeaning": "The least or smallest possible amount or degree.",
+    "wordPronunciation": "/ˈmæk.sɪ.məm/",
+    "oppositePronunciation": "/ˈmɪn.ɪ.məm/",
+    "wordSynonyms": [
+      "peak",
+      "upper limit"
+    ],
+    "oppositeSynonyms": [
+      "lowest",
+      "least"
+    ]
   },
   {
     "id": "pair_069",
@@ -756,7 +1572,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Ink from a marker leaves a permanent stain.",
     "exampleOpposite": "They set up a temporary booth for the book fair.",
-    "usageTip": "Lasting forever versus lasting for a short time."
+    "usageTip": "Lasting forever versus lasting for a short time.",
+    "wordMeaning": "Lasting or intended to last forever without change.",
+    "oppositeMeaning": "Lasting for only a limited period of time.",
+    "wordPronunciation": "/ˈpɜː.mə.nənt/",
+    "oppositePronunciation": "/ˈtem.pər.ər.i/",
+    "wordSynonyms": [
+      "lasting",
+      "enduring"
+    ],
+    "oppositeSynonyms": [
+      "brief",
+      "short-term"
+    ]
   },
   {
     "id": "pair_070",
@@ -767,7 +1595,19 @@
     "difficulty": "advanced",
     "exampleWord": "Building a small project gives practical experience.",
     "exampleOpposite": "The lecture explained the theoretical background first.",
-    "usageTip": "Hands-on real application versus abstract ideas."
+    "usageTip": "Hands-on real application versus abstract ideas.",
+    "wordMeaning": "Focused on real-world use and hands-on action.",
+    "oppositeMeaning": "Based on ideas or principles rather than actual practice.",
+    "wordPronunciation": "/ˈpræk.tɪ.kəl/",
+    "oppositePronunciation": "/ˌθɪəˈret.ɪ.kəl/",
+    "wordSynonyms": [
+      "useful",
+      "hands-on"
+    ],
+    "oppositeSynonyms": [
+      "abstract",
+      "conceptual"
+    ]
   },
   {
     "id": "pair_071",
@@ -778,7 +1618,19 @@
     "difficulty": "advanced",
     "exampleWord": "The library has a strict rule against loud calls.",
     "exampleOpposite": "A lenient deadline gave students two extra days.",
-    "usageTip": "\"Lenient\" describes gentle, forgiving rules or judgment."
+    "usageTip": "\"Lenient\" describes gentle, forgiving rules or judgment.",
+    "wordMeaning": "Demanding that rules are obeyed completely.",
+    "oppositeMeaning": "Permissive, forgiving, and not harsh with rules.",
+    "wordPronunciation": "/strɪkt/",
+    "oppositePronunciation": "/ˈliː.ni.ənt/",
+    "wordSynonyms": [
+      "firm",
+      "rigorous"
+    ],
+    "oppositeSynonyms": [
+      "forgiving",
+      "tolerant"
+    ]
   },
   {
     "id": "pair_072",
@@ -789,7 +1641,19 @@
     "difficulty": "beginner",
     "exampleWord": "Consistent effort turns small habits into real success.",
     "exampleOpposite": "Treating failure as feedback makes you stronger.",
-    "usageTip": "Verb forms are \"succeed\" and \"fail\"."
+    "usageTip": "Verb forms are \"succeed\" and \"fail\".",
+    "wordMeaning": "The achievement of an aim or desired outcome.",
+    "oppositeMeaning": "Lack of success in achieving an intended goal.",
+    "wordPronunciation": "/səkˈses/",
+    "oppositePronunciation": "/ˈfeɪ.ljə/",
+    "wordSynonyms": [
+      "achievement",
+      "victory"
+    ],
+    "oppositeSynonyms": [
+      "defeat",
+      "setback"
+    ]
   },
   {
     "id": "pair_073",
@@ -800,7 +1664,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Daily reading will expand your vocabulary steadily.",
     "exampleOpposite": "Wool sweaters may shrink if washed in hot water.",
-    "usageTip": "Both verbs work for physical size as well as abstract ideas."
+    "usageTip": "Both verbs work for physical size as well as abstract ideas.",
+    "wordMeaning": "To become or make larger in size, number, or scope.",
+    "oppositeMeaning": "To become or make smaller in size or amount.",
+    "wordPronunciation": "/ɪkˈspænd/",
+    "oppositePronunciation": "/ʃrɪŋk/",
+    "wordSynonyms": [
+      "grow",
+      "broaden"
+    ],
+    "oppositeSynonyms": [
+      "contract",
+      "reduce"
+    ]
   },
   {
     "id": "pair_074",
@@ -811,7 +1687,19 @@
     "difficulty": "beginner",
     "exampleWord": "She decided to accept the invitation to speak.",
     "exampleOpposite": "He had to refuse the offer due to travel plans.",
-    "usageTip": "Do not confuse \"accept\" (receive) with \"except\" (exclude)."
+    "usageTip": "Do not confuse \"accept\" (receive) with \"except\" (exclude).",
+    "wordMeaning": "To agree to receive, take, or approve something.",
+    "oppositeMeaning": "To say no to an offer, request, or invitation.",
+    "wordPronunciation": "/əkˈsept/",
+    "oppositePronunciation": "/rɪˈfjuːz/",
+    "wordSynonyms": [
+      "receive",
+      "approve"
+    ],
+    "oppositeSynonyms": [
+      "decline",
+      "reject"
+    ]
   },
   {
     "id": "pair_075",
@@ -822,7 +1710,19 @@
     "difficulty": "beginner",
     "exampleWord": "Add the two scores together to find the total.",
     "exampleOpposite": "Subtract the discount from the original price.",
-    "usageTip": "Core math verbs: addition versus subtraction."
+    "usageTip": "Core math verbs: addition versus subtraction.",
+    "wordMeaning": "To combine numbers or items to increase the total.",
+    "oppositeMeaning": "To take one number or amount away from another.",
+    "wordPronunciation": "/æd/",
+    "oppositePronunciation": "/səbˈtrækt/",
+    "wordSynonyms": [
+      "combine",
+      "include"
+    ],
+    "oppositeSynonyms": [
+      "deduct",
+      "remove"
+    ]
   },
   {
     "id": "pair_076",
@@ -833,7 +1733,19 @@
     "difficulty": "beginner",
     "exampleWord": "Most teammates agree on the new schedule.",
     "exampleOpposite": "It is fine to disagree politely during a discussion.",
-    "usageTip": "Use \"agree with\" a person and \"agree on\" a topic."
+    "usageTip": "Use \"agree with\" a person and \"agree on\" a topic.",
+    "wordMeaning": "To have the same opinion or say yes to a plan.",
+    "oppositeMeaning": "To have a different opinion or refuse to concur.",
+    "wordPronunciation": "/əˈɡriː/",
+    "oppositePronunciation": "/ˌdɪs.əˈɡriː/",
+    "wordSynonyms": [
+      "concur",
+      "consent"
+    ],
+    "oppositeSynonyms": [
+      "dispute",
+      "object"
+    ]
   },
   {
     "id": "pair_077",
@@ -844,7 +1756,19 @@
     "difficulty": "intermediate",
     "exampleWord": "The park rules allow leashed dogs on every trail.",
     "exampleOpposite": "Signs forbid taking flash photos inside the gallery.",
-    "usageTip": "\"Permit\" is a formal synonym for \"allow\"."
+    "usageTip": "\"Permit\" is a formal synonym for \"allow\".",
+    "wordMeaning": "To give permission for someone to do something.",
+    "oppositeMeaning": "To officially order someone not to do something.",
+    "wordPronunciation": "/əˈlaʊ/",
+    "oppositePronunciation": "/fəˈbɪd/",
+    "wordSynonyms": [
+      "permit",
+      "enable"
+    ],
+    "oppositeSynonyms": [
+      "prohibit",
+      "ban"
+    ]
   },
   {
     "id": "pair_078",
@@ -855,7 +1779,19 @@
     "difficulty": "intermediate",
     "exampleWord": "The evening ferry will arrive at six o'clock.",
     "exampleOpposite": "Flights to the coast depart from gate four.",
-    "usageTip": "Frequently paired on airport and train boards."
+    "usageTip": "Frequently paired on airport and train boards.",
+    "wordMeaning": "To reach a destination at the end of a journey.",
+    "oppositeMeaning": "To leave a place, especially to begin a journey.",
+    "wordPronunciation": "/əˈraɪv/",
+    "oppositePronunciation": "/dɪˈpɑːt/",
+    "wordSynonyms": [
+      "reach",
+      "appear"
+    ],
+    "oppositeSynonyms": [
+      "leave",
+      "exit"
+    ]
   },
   {
     "id": "pair_079",
@@ -866,7 +1802,19 @@
     "difficulty": "advanced",
     "exampleWord": "Climbers slowly ascend the steep ridge before noon.",
     "exampleOpposite": "The hikers descend carefully along the gravel trail.",
-    "usageTip": "Ascend means go up; descend means go down."
+    "usageTip": "Ascend means go up; descend means go down.",
+    "wordMeaning": "To move upward or climb to a higher point.",
+    "oppositeMeaning": "To move downward from a higher place to a lower one.",
+    "wordPronunciation": "/əˈsend/",
+    "oppositePronunciation": "/dɪˈsend/",
+    "wordSynonyms": [
+      "climb",
+      "rise"
+    ],
+    "oppositeSynonyms": [
+      "drop",
+      "sink"
+    ]
   },
   {
     "id": "pair_080",
@@ -877,7 +1825,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Chess players must plan when to attack the center.",
     "exampleOpposite": "Two defenders stayed back to defend the goal.",
-    "usageTip": "Common in sports, strategy games, and debates."
+    "usageTip": "Common in sports, strategy games, and debates.",
+    "wordMeaning": "To take aggressive action against a person or place.",
+    "oppositeMeaning": "To protect someone or something from harm or attack.",
+    "wordPronunciation": "/əˈtæk/",
+    "oppositePronunciation": "/dɪˈfend/",
+    "wordSynonyms": [
+      "strike",
+      "assault"
+    ],
+    "oppositeSynonyms": [
+      "protect",
+      "guard"
+    ]
   },
   {
     "id": "pair_081",
@@ -888,7 +1848,19 @@
     "difficulty": "beginner",
     "exampleWord": "Classes begin promptly at nine every morning.",
     "exampleOpposite": "The festival will end with a lantern parade.",
-    "usageTip": "\"Start\" and \"finish\" are everyday synonyms."
+    "usageTip": "\"Start\" and \"finish\" are everyday synonyms.",
+    "wordMeaning": "To start doing something or come into existence.",
+    "oppositeMeaning": "To reach the final point; to stop or finish.",
+    "wordPronunciation": "/bɪˈɡɪn/",
+    "oppositePronunciation": "/end/",
+    "wordSynonyms": [
+      "start",
+      "commence"
+    ],
+    "oppositeSynonyms": [
+      "finish",
+      "conclude"
+    ]
   },
   {
     "id": "pair_082",
@@ -899,7 +1871,19 @@
     "difficulty": "intermediate",
     "exampleWord": "May I borrow your dictionary for a minute?",
     "exampleOpposite": "I can lend you my spare pen until Friday.",
-    "usageTip": "You borrow FROM someone; you lend TO someone."
+    "usageTip": "You borrow FROM someone; you lend TO someone.",
+    "wordMeaning": "To take and use something intending to return it.",
+    "oppositeMeaning": "To give something temporarily expecting it back.",
+    "wordPronunciation": "/ˈbɒr.əʊ/",
+    "oppositePronunciation": "/lend/",
+    "wordSynonyms": [
+      "loan",
+      "take"
+    ],
+    "oppositeSynonyms": [
+      "advance",
+      "provide"
+    ]
   },
   {
     "id": "pair_083",
@@ -910,7 +1894,19 @@
     "difficulty": "beginner",
     "exampleWord": "Volunteers worked together to build the footbridge.",
     "exampleOpposite": "A fierce storm can destroy fragile coastal huts.",
-    "usageTip": "Also applies figuratively: build trust versus destroy trust."
+    "usageTip": "Also applies figuratively: build trust versus destroy trust.",
+    "wordMeaning": "To construct something by putting parts together.",
+    "oppositeMeaning": "To damage something so completely it cannot be used.",
+    "wordPronunciation": "/bɪld/",
+    "oppositePronunciation": "/dɪˈstrɔɪ/",
+    "wordSynonyms": [
+      "construct",
+      "create"
+    ],
+    "oppositeSynonyms": [
+      "ruin",
+      "demolish"
+    ]
   },
   {
     "id": "pair_084",
@@ -921,7 +1917,19 @@
     "difficulty": "beginner",
     "exampleWord": "We buy fresh vegetables at the Saturday market.",
     "exampleOpposite": "They sell handmade notebooks across the street.",
-    "usageTip": "Irregular past tenses: bought and sold."
+    "usageTip": "Irregular past tenses: bought and sold.",
+    "wordMeaning": "To obtain something in exchange for money.",
+    "oppositeMeaning": "To give something to someone in exchange for money.",
+    "wordPronunciation": "/baɪ/",
+    "oppositePronunciation": "/sel/",
+    "wordSynonyms": [
+      "purchase",
+      "acquire"
+    ],
+    "oppositeSynonyms": [
+      "trade",
+      "market"
+    ]
   },
   {
     "id": "pair_085",
@@ -932,7 +1940,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Good coaches encourage players after tough games.",
     "exampleOpposite": "Harsh criticism can discourage beginners from trying.",
-    "usageTip": "Notice \"en-\" gives courage while \"dis-\" takes it away."
+    "usageTip": "Notice \"en-\" gives courage while \"dis-\" takes it away.",
+    "wordMeaning": "To give support, confidence, or hope to someone.",
+    "oppositeMeaning": "To cause someone to lose confidence or enthusiasm.",
+    "wordPronunciation": "/ɪnˈkʌr.ɪdʒ/",
+    "oppositePronunciation": "/dɪsˈkʌr.ɪdʒ/",
+    "wordSynonyms": [
+      "inspire",
+      "motivate"
+    ],
+    "oppositeSynonyms": [
+      "deter",
+      "dishearten"
+    ]
   },
   {
     "id": "pair_086",
@@ -943,7 +1963,19 @@
     "difficulty": "beginner",
     "exampleWord": "Please knock before you enter the studio.",
     "exampleOpposite": "Remember to turn off the lights when you leave.",
-    "usageTip": "Do not add \"into\" after \"enter\" for physical rooms."
+    "usageTip": "Do not add \"into\" after \"enter\" for physical rooms.",
+    "wordMeaning": "To come or go into a room, building, or place.",
+    "oppositeMeaning": "To go away from a place or person.",
+    "wordPronunciation": "/ˈen.tə/",
+    "oppositePronunciation": "/liːv/",
+    "wordSynonyms": [
+      "go in",
+      "join"
+    ],
+    "oppositeSynonyms": [
+      "depart",
+      "exit"
+    ]
   },
   {
     "id": "pair_087",
@@ -954,7 +1986,19 @@
     "difficulty": "beginner",
     "exampleWord": "Students follow the guide through the science hall.",
     "exampleOpposite": "She volunteered to lead the group warm-up.",
-    "usageTip": "Past tense of \"lead\" is \"led\"."
+    "usageTip": "Past tense of \"lead\" is \"led\".",
+    "wordMeaning": "To go or come after someone or something.",
+    "oppositeMeaning": "To guide or direct a group in a particular direction.",
+    "wordPronunciation": "/ˈfɒl.əʊ/",
+    "oppositePronunciation": "/liːd/",
+    "wordSynonyms": [
+      "trail",
+      "pursue"
+    ],
+    "oppositeSynonyms": [
+      "guide",
+      "direct"
+    ]
   },
   {
     "id": "pair_088",
@@ -965,7 +2009,19 @@
     "difficulty": "beginner",
     "exampleWord": "Do not forget to bring your library card.",
     "exampleOpposite": "Writing notes helps you remember new opposites.",
-    "usageTip": "Irregular forms for forget: forgot, forgotten."
+    "usageTip": "Irregular forms for forget: forgot, forgotten.",
+    "wordMeaning": "To fail to remember or recall information.",
+    "oppositeMeaning": "To keep something in your memory and recall it.",
+    "wordPronunciation": "/fəˈɡet/",
+    "oppositePronunciation": "/rɪˈmem.bə/",
+    "wordSynonyms": [
+      "overlook",
+      "omit"
+    ],
+    "oppositeSynonyms": [
+      "recall",
+      "retain"
+    ]
   },
   {
     "id": "pair_089",
@@ -976,7 +2032,19 @@
     "difficulty": "beginner",
     "exampleWord": "Always give clear examples when teaching a word.",
     "exampleOpposite": "Please take only one handout per person.",
-    "usageTip": "Everyday action pair with many useful phrasal verbs."
+    "usageTip": "Everyday action pair with many useful phrasal verbs.",
+    "wordMeaning": "To freely transfer possession of something to someone.",
+    "oppositeMeaning": "To lay hold of or receive something into your possession.",
+    "wordPronunciation": "/ɡɪv/",
+    "oppositePronunciation": "/teɪk/",
+    "wordSynonyms": [
+      "offer",
+      "hand"
+    ],
+    "oppositeSynonyms": [
+      "grab",
+      "collect"
+    ]
   },
   {
     "id": "pair_090",
@@ -987,7 +2055,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Regular practice will increase your reading speed.",
     "exampleOpposite": "Insulation helps decrease winter heating costs.",
-    "usageTip": "Useful in both verbs and nouns for trends and graphs."
+    "usageTip": "Useful in both verbs and nouns for trends and graphs.",
+    "wordMeaning": "To become or make larger in amount, size, or degree.",
+    "oppositeMeaning": "To become or make smaller or fewer in amount.",
+    "wordPronunciation": "/ɪnˈkriːs/",
+    "oppositePronunciation": "/dɪˈkriːs/",
+    "wordSynonyms": [
+      "raise",
+      "boost"
+    ],
+    "oppositeSynonyms": [
+      "reduce",
+      "lower"
+    ]
   },
   {
     "id": "pair_091",
@@ -998,7 +2078,19 @@
     "difficulty": "advanced",
     "exampleWord": "Fresh water is scarce during a long drought.",
     "exampleOpposite": "Rainforests support abundant plant and animal life.",
-    "usageTip": "Use \"abundant\" when something is plentiful in quantity."
+    "usageTip": "Use \"abundant\" when something is plentiful in quantity.",
+    "wordMeaning": "Insufficient for the demand; hard to find.",
+    "oppositeMeaning": "Existing or available in large quantities.",
+    "wordPronunciation": "/skeəs/",
+    "oppositePronunciation": "/əˈbʌn.dənt/",
+    "wordSynonyms": [
+      "rare",
+      "limited"
+    ],
+    "oppositeSynonyms": [
+      "plentiful",
+      "ample"
+    ]
   },
   {
     "id": "pair_092",
@@ -1009,7 +2101,19 @@
     "difficulty": "beginner",
     "exampleWord": "They packed a big suitcase for the two-week trip.",
     "exampleOpposite": "She kept a small notebook inside her coat pocket.",
-    "usageTip": "Everyday size pair; try \"enormous\" and \"tiny\" for variety."
+    "usageTip": "Everyday size pair; try \"enormous\" and \"tiny\" for variety.",
+    "wordMeaning": "Of considerable size, extent, or importance.",
+    "oppositeMeaning": "Of limited size or amount; little.",
+    "wordPronunciation": "/bɪɡ/",
+    "oppositePronunciation": "/smɔːl/",
+    "wordSynonyms": [
+      "large",
+      "huge"
+    ],
+    "oppositeSynonyms": [
+      "little",
+      "compact"
+    ]
   },
   {
     "id": "pair_093",
@@ -1020,7 +2124,19 @@
     "difficulty": "intermediate",
     "exampleWord": "A blunt pencil draws thick, smudgy lines.",
     "exampleOpposite": "Use a sharp knife carefully when slicing apples.",
-    "usageTip": "Also describes speaking style: direct and blunt."
+    "usageTip": "Also describes speaking style: direct and blunt.",
+    "wordMeaning": "Having a worn-down edge or point; not sharp.",
+    "oppositeMeaning": "Having an edge or point able to cut or pierce.",
+    "wordPronunciation": "/blʌnt/",
+    "oppositePronunciation": "/ʃɑːp/",
+    "wordSynonyms": [
+      "dull",
+      "rounded"
+    ],
+    "oppositeSynonyms": [
+      "keen",
+      "pointed"
+    ]
   },
   {
     "id": "pair_094",
@@ -1031,7 +2147,19 @@
     "difficulty": "advanced",
     "exampleWord": "A flexible schedule helps balance study and rest.",
     "exampleOpposite": "Rigid rules leave little room for creative solutions.",
-    "usageTip": "Describes both physical bending and adaptable attitudes."
+    "usageTip": "Describes both physical bending and adaptable attitudes.",
+    "wordMeaning": "Able to bend easily or adapt to change.",
+    "oppositeMeaning": "Unable to bend or be forced out of shape; strict.",
+    "wordPronunciation": "/ˈflek.sə.bəl/",
+    "oppositePronunciation": "/ˈrɪdʒ.ɪd/",
+    "wordSynonyms": [
+      "adaptable",
+      "bendable"
+    ],
+    "oppositeSynonyms": [
+      "stiff",
+      "inflexible"
+    ]
   },
   {
     "id": "pair_095",
@@ -1042,7 +2170,19 @@
     "difficulty": "beginner",
     "exampleWord": "The express train offers a fast ride downtown.",
     "exampleOpposite": "A slow walk helps you notice neighborhood details.",
-    "usageTip": "\"Fast\" is both adjective and adverb (never \"fastly\")."
+    "usageTip": "\"Fast\" is both adjective and adverb (never \"fastly\").",
+    "wordMeaning": "Moving or capable of moving at high speed.",
+    "oppositeMeaning": "Moving or happening at a low speed.",
+    "wordPronunciation": "/fɑːst/",
+    "oppositePronunciation": "/sləʊ/",
+    "wordSynonyms": [
+      "quick",
+      "rapid"
+    ],
+    "oppositeSynonyms": [
+      "unhurried",
+      "sluggish"
+    ]
   },
   {
     "id": "pair_096",
@@ -1053,7 +2193,19 @@
     "difficulty": "intermediate",
     "exampleWord": "Give a firm handshake when greeting someone formally.",
     "exampleOpposite": "Ripe pears should feel slightly soft, not rock hard.",
-    "usageTip": "Also means resolute when describing decisions or voices."
+    "usageTip": "Also means resolute when describing decisions or voices.",
+    "wordMeaning": "Solid and resistant to pressure; steady.",
+    "oppositeMeaning": "Easy to press, mold, or cut; gentle.",
+    "wordPronunciation": "/fɜːm/",
+    "oppositePronunciation": "/sɒft/",
+    "wordSynonyms": [
+      "solid",
+      "steady"
+    ],
+    "oppositeSynonyms": [
+      "gentle",
+      "tender"
+    ]
   },
   {
     "id": "pair_097",
@@ -1064,7 +2216,19 @@
     "difficulty": "beginner",
     "exampleWord": "A giant statue stood at the center of the plaza.",
     "exampleOpposite": "A tiny ladybug landed softly on the green leaf.",
-    "usageTip": "Stronger, more vivid contrast than \"big\" and \"small\"."
+    "usageTip": "Stronger, more vivid contrast than \"big\" and \"small\".",
+    "wordMeaning": "Of very great size or force; huge.",
+    "oppositeMeaning": "Very small in size or amount.",
+    "wordPronunciation": "/ˈdʒaɪ.ənt/",
+    "oppositePronunciation": "/ˈtaɪ.ni/",
+    "wordSynonyms": [
+      "enormous",
+      "massive"
+    ],
+    "oppositeSynonyms": [
+      "miniature",
+      "minute"
+    ]
   },
   {
     "id": "pair_098",
@@ -1075,7 +2239,19 @@
     "difficulty": "beginner",
     "exampleWord": "Strong pillars support the weight of the roof.",
     "exampleOpposite": "The Wi-Fi signal felt weak inside the basement.",
-    "usageTip": "Applies to muscles, arguments, coffee, and signals."
+    "usageTip": "Applies to muscles, arguments, coffee, and signals.",
+    "wordMeaning": "Having great physical power, force, or resilience.",
+    "oppositeMeaning": "Lacking power, strength, or resistance.",
+    "wordPronunciation": "/strɒŋ/",
+    "oppositePronunciation": "/wiːk/",
+    "wordSynonyms": [
+      "powerful",
+      "sturdy"
+    ],
+    "oppositeSynonyms": [
+      "fragile",
+      "feeble"
+    ]
   },
   {
     "id": "pair_099",
@@ -1086,7 +2262,19 @@
     "difficulty": "beginner",
     "exampleWord": "Balanced meals help keep your body healthy.",
     "exampleOpposite": "Rest at home until you no longer feel sick.",
-    "usageTip": "\"Ill\" is a slightly more formal synonym for \"sick\"."
+    "usageTip": "\"Ill\" is a slightly more formal synonym for \"sick\".",
+    "wordMeaning": "In good physical or mental condition; well.",
+    "oppositeMeaning": "Affected by illness or poor health; unwell.",
+    "wordPronunciation": "/ˈhel.θi/",
+    "oppositePronunciation": "/sɪk/",
+    "wordSynonyms": [
+      "fit",
+      "well"
+    ],
+    "oppositeSynonyms": [
+      "ill",
+      "unwell"
+    ]
   },
   {
     "id": "pair_100",
@@ -1097,7 +2285,19 @@
     "difficulty": "advanced",
     "exampleWord": "Dense fog reduced visibility along the highway.",
     "exampleOpposite": "Sparse grass grew across the dry hillside.",
-    "usageTip": "Dense means tightly packed; sparse means thin and scattered."
+    "usageTip": "Dense means tightly packed; sparse means thin and scattered.",
+    "wordMeaning": "Closely compacted together; crowded or thick.",
+    "oppositeMeaning": "Thinly scattered or distributed; not crowded.",
+    "wordPronunciation": "/dens/",
+    "oppositePronunciation": "/spɑːs/",
+    "wordSynonyms": [
+      "thick",
+      "packed"
+    ],
+    "oppositeSynonyms": [
+      "scattered",
+      "thin"
+    ]
   },
   {
     "id": "pair_101",
@@ -1108,7 +2308,19 @@
     "difficulty": "beginner",
     "exampleWord": "The documentary shared interesting facts about oceans.",
     "exampleOpposite": "Repeating the same slide ten times became boring.",
-    "usageTip": "Use \"-ing\" for things and \"-ed\" for how you feel."
+    "usageTip": "Use \"-ing\" for things and \"-ed\" for how you feel.",
+    "wordMeaning": "Arousing curiosity, attention, or enjoyment.",
+    "oppositeMeaning": "Not interesting; dull and tiring.",
+    "wordPronunciation": "/ˈɪn.trəs.tɪŋ/",
+    "oppositePronunciation": "/ˈbɔː.rɪŋ/",
+    "wordSynonyms": [
+      "engaging",
+      "fascinating"
+    ],
+    "oppositeSynonyms": [
+      "dull",
+      "monotonous"
+    ]
   },
   {
     "id": "pair_102",
@@ -1119,7 +2331,19 @@
     "difficulty": "beginner",
     "exampleWord": "We took a long scenic drive through the hills.",
     "exampleOpposite": "Read a short story before bed each night.",
-    "usageTip": "Used for both physical length and duration of time."
+    "usageTip": "Used for both physical length and duration of time.",
+    "wordMeaning": "Measuring a great distance or lasting much time.",
+    "oppositeMeaning": "Measuring a small distance or lasting little time.",
+    "wordPronunciation": "/lɒŋ/",
+    "oppositePronunciation": "/ʃɔːt/",
+    "wordSynonyms": [
+      "lengthy",
+      "extended"
+    ],
+    "oppositeSynonyms": [
+      "brief",
+      "compact"
+    ]
   },
   {
     "id": "pair_103",
@@ -1130,7 +2354,19 @@
     "difficulty": "beginner",
     "exampleWord": "Wear loose clothes for comfortable stretching.",
     "exampleOpposite": "The jar lid was too tight to open by hand.",
-    "usageTip": "Do not confuse \"loose\" (not tight) with the verb \"lose\"."
+    "usageTip": "Do not confuse \"loose\" (not tight) with the verb \"lose\".",
+    "wordMeaning": "Not firmly or tightly fixed in place; roomy.",
+    "oppositeMeaning": "Fixed, fastened, or closed firmly; snug.",
+    "wordPronunciation": "/luːs/",
+    "oppositePronunciation": "/taɪt/",
+    "wordSynonyms": [
+      "baggy",
+      "slack"
+    ],
+    "oppositeSynonyms": [
+      "snug",
+      "secure"
+    ]
   },
   {
     "id": "pair_104",
@@ -1141,7 +2377,19 @@
     "difficulty": "beginner",
     "exampleWord": "The old storyteller remembered songs from long ago.",
     "exampleOpposite": "Young learners pick up new words through play.",
-    "usageTip": "Use \"old/new\" for objects and \"old/young\" for living beings."
+    "usageTip": "Use \"old/new\" for objects and \"old/young\" for living beings.",
+    "wordMeaning": "Having lived for a long time; not young.",
+    "oppositeMeaning": "Having lived or existed for only a short time.",
+    "wordPronunciation": "/əʊld/",
+    "oppositePronunciation": "/jʌŋ/",
+    "wordSynonyms": [
+      "elderly",
+      "aged"
+    ],
+    "oppositeSynonyms": [
+      "youthful",
+      "juvenile"
+    ]
   },
   {
     "id": "pair_105",
@@ -1152,7 +2400,19 @@
     "difficulty": "beginner",
     "exampleWord": "The soil in the delta is rich with nutrients.",
     "exampleOpposite": "Poor lighting makes small text hard to read.",
-    "usageTip": "Works for wealth as well as quality (rich flavor, poor quality)."
+    "usageTip": "Works for wealth as well as quality (rich flavor, poor quality).",
+    "wordMeaning": "Having a great deal of money, resources, or value.",
+    "oppositeMeaning": "Lacking sufficient money, resources, or quality.",
+    "wordPronunciation": "/rɪtʃ/",
+    "oppositePronunciation": "/pʊə/",
+    "wordSynonyms": [
+      "wealthy",
+      "abundant"
+    ],
+    "oppositeSynonyms": [
+      "needy",
+      "lacking"
+    ]
   },
   {
     "id": "pair_106",
@@ -1163,7 +2423,19 @@
     "difficulty": "beginner",
     "exampleWord": "Use a ruler to draw a perfectly straight line.",
     "exampleOpposite": "The bridge features a graceful curved arch.",
-    "usageTip": "Useful geometric adjectives for directions and shapes."
+    "usageTip": "Useful geometric adjectives for directions and shapes.",
+    "wordMeaning": "Extending in one direction without a bend or curve.",
+    "oppositeMeaning": "Having the form of a rounded line or bend.",
+    "wordPronunciation": "/streɪt/",
+    "oppositePronunciation": "/kɜːvd/",
+    "wordSynonyms": [
+      "direct",
+      "aligned"
+    ],
+    "oppositeSynonyms": [
+      "bent",
+      "arched"
+    ]
   },
   {
     "id": "pair_107",
@@ -1174,7 +2446,19 @@
     "difficulty": "beginner",
     "exampleWord": "She wore a thick jacket during the snowfall.",
     "exampleOpposite": "A thin sheet of paper tore easily at the corner.",
-    "usageTip": "Describes books, coats, liquids, and slices of bread."
+    "usageTip": "Describes books, coats, liquids, and slices of bread.",
+    "wordMeaning": "Having a large distance between opposite surfaces.",
+    "oppositeMeaning": "Having a small distance between opposite surfaces.",
+    "wordPronunciation": "/θɪk/",
+    "oppositePronunciation": "/θɪn/",
+    "wordSynonyms": [
+      "chunky",
+      "dense"
+    ],
+    "oppositeSynonyms": [
+      "slim",
+      "slender"
+    ]
   },
   {
     "id": "pair_108",
@@ -1185,6 +2469,18 @@
     "difficulty": "advanced",
     "exampleWord": "Clean window glass is transparent and lets light through.",
     "exampleOpposite": "Thick wooden doors are opaque and block your view.",
-    "usageTip": "Use \"translucent\" for materials in between that scatter light."
+    "usageTip": "Use \"translucent\" for materials in between that scatter light.",
+    "wordMeaning": "Allowing light to pass through so objects can be seen clearly.",
+    "oppositeMeaning": "Not able to be seen through; blocking light.",
+    "wordPronunciation": "/trænsˈpær.ənt/",
+    "oppositePronunciation": "/əʊˈpeɪk/",
+    "wordSynonyms": [
+      "clear",
+      "see-through"
+    ],
+    "oppositeSynonyms": [
+      "cloudy",
+      "solid"
+    ]
   }
 ]

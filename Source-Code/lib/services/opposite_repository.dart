@@ -68,6 +68,28 @@ class OppositeRepository {
     return _pairs.where((pair) => pair.categoryId == categoryId).toList();
   }
 
+  /// Returns related opposite pairs from the same category, prioritizing
+  /// matching difficulty and part of speech for easier beginner discovery.
+  List<OppositePair> relatedPairs(OppositePair pair, {int limit = 4}) {
+    final candidates = _pairs
+        .where((item) => item.id != pair.id && item.categoryId == pair.categoryId)
+        .toList();
+
+    candidates.sort((a, b) {
+      final aScore = (a.difficulty == pair.difficulty ? 0 : 2) +
+          (a.partOfSpeech == pair.partOfSpeech ? 0 : 1);
+      final bScore = (b.difficulty == pair.difficulty ? 0 : 2) +
+          (b.partOfSpeech == pair.partOfSpeech ? 0 : 1);
+      final rankCompare = aScore.compareTo(bScore);
+      if (rankCompare != 0) {
+        return rankCompare;
+      }
+      return a.word.toLowerCase().compareTo(b.word.toLowerCase());
+    });
+
+    return candidates.take(limit).toList();
+  }
+
   String categoryNameById(String categoryId) {
     for (final category in _categories) {
       if (category.id == categoryId) {

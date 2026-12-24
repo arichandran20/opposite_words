@@ -30,6 +30,12 @@ class OppositePair {
     required this.exampleWord,
     required this.exampleOpposite,
     required this.usageTip,
+    this.wordMeaning = '',
+    this.oppositeMeaning = '',
+    this.wordPronunciation = '',
+    this.oppositePronunciation = '',
+    this.wordSynonyms = const [],
+    this.oppositeSynonyms = const [],
   });
 
   final String id;
@@ -41,6 +47,12 @@ class OppositePair {
   final String exampleWord;
   final String exampleOpposite;
   final String usageTip;
+  final String wordMeaning;
+  final String oppositeMeaning;
+  final String wordPronunciation;
+  final String oppositePronunciation;
+  final List<String> wordSynonyms;
+  final List<String> oppositeSynonyms;
 
   factory OppositePair.fromJson(Map<String, dynamic> json) {
     return OppositePair(
@@ -55,6 +67,16 @@ class OppositePair {
       exampleWord: json['exampleWord'] as String? ?? '',
       exampleOpposite: json['exampleOpposite'] as String? ?? '',
       usageTip: json['usageTip'] as String? ?? '',
+      wordMeaning: json['wordMeaning'] as String? ?? '',
+      oppositeMeaning: json['oppositeMeaning'] as String? ?? '',
+      wordPronunciation: json['wordPronunciation'] as String? ?? '',
+      oppositePronunciation: json['oppositePronunciation'] as String? ?? '',
+      wordSynonyms: (json['wordSynonyms'] as List<dynamic>? ?? const [])
+          .map((item) => item as String)
+          .toList(),
+      oppositeSynonyms: (json['oppositeSynonyms'] as List<dynamic>? ?? const [])
+          .map((item) => item as String)
+          .toList(),
     );
   }
 
@@ -69,6 +91,12 @@ class OppositePair {
       'exampleWord': exampleWord,
       'exampleOpposite': exampleOpposite,
       'usageTip': usageTip,
+      'wordMeaning': wordMeaning,
+      'oppositeMeaning': oppositeMeaning,
+      'wordPronunciation': wordPronunciation,
+      'oppositePronunciation': oppositePronunciation,
+      'wordSynonyms': wordSynonyms,
+      'oppositeSynonyms': oppositeSynonyms,
     };
   }
 }
