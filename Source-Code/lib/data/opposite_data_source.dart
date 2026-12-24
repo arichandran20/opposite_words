@@ -1,3 +1,7 @@
+import 'dart:convert';
+
+import 'package:flutter/services.dart';
+import 'package:oppora/core/constants/app_constants.dart';
 import 'package:oppora/models/learning_category.dart';
 import 'package:oppora/models/opposite_pair.dart';
 
@@ -7,11 +11,16 @@ abstract class OppositeDataSource {
   Future<List<OppositePair>> loadPairs();
 }
 
-/// Default local data source with initial sample pairs.
-///
-/// Will be expanded to load the full curated `assets/data/opposites.json`
-/// dataset in the dictionary data milestone.
+/// Loads Oppora's curated offline dictionary from bundled JSON assets.
 class LocalOppositeDataSource implements OppositeDataSource {
+  LocalOppositeDataSource({
+    this.assetPath = AppConstants.oppositesAssetPath,
+    Future<String> Function(String path)? jsonLoader,
+  }) : _jsonLoader = jsonLoader ?? rootBundle.loadString;
+
+  final String assetPath;
+  final Future<String> Function(String path) _jsonLoader;
+
   @override
   Future<List<LearningCategory>> loadCategories() async {
     return const [
@@ -56,95 +65,10 @@ class LocalOppositeDataSource implements OppositeDataSource {
 
   @override
   Future<List<OppositePair>> loadPairs() async {
-    return const [
-      OppositePair(
-        id: 'pair_001',
-        word: 'Generous',
-        opposite: 'Selfish',
-        categoryId: 'emotions',
-        partOfSpeech: 'adjective',
-        difficulty: WordDifficulty.intermediate,
-        exampleWord: 'She was generous with her time and helped every student.',
-        exampleOpposite: 'He made a selfish choice and refused to share the notes.',
-        usageTip: 'Use "generous" for willingness to give time, help, or money.',
-      ),
-      OppositePair(
-        id: 'pair_002',
-        word: 'Bright',
-        opposite: 'Dim',
-        categoryId: 'nature',
-        partOfSpeech: 'adjective',
-        difficulty: WordDifficulty.beginner,
-        exampleWord: 'The morning sun filled the room with bright light.',
-        exampleOpposite: 'We switched to a dim lamp before going to sleep.',
-        usageTip: '"Dim" describes soft or low light, while "bright" describes strong light.',
-      ),
-      OppositePair(
-        id: 'pair_003',
-        word: 'Ancient',
-        opposite: 'Modern',
-        categoryId: 'daily_life',
-        partOfSpeech: 'adjective',
-        difficulty: WordDifficulty.beginner,
-        exampleWord: 'They visited an ancient temple built centuries ago.',
-        exampleOpposite: 'The museum sits beside a modern glass library.',
-        usageTip: 'Use "ancient" for very old history and "modern" for present-day design.',
-      ),
-      OppositePair(
-        id: 'pair_004',
-        word: 'Expand',
-        opposite: 'Shrink',
-        categoryId: 'actions',
-        partOfSpeech: 'verb',
-        difficulty: WordDifficulty.intermediate,
-        exampleWord: 'Daily reading will expand your vocabulary steadily.',
-        exampleOpposite: 'Wool sweaters may shrink if washed in hot water.',
-        usageTip: 'Both verbs work for physical size as well as abstract ideas.',
-      ),
-      OppositePair(
-        id: 'pair_005',
-        word: 'Complex',
-        opposite: 'Simple',
-        categoryId: 'school_work',
-        partOfSpeech: 'adjective',
-        difficulty: WordDifficulty.intermediate,
-        exampleWord: 'The puzzle looked complex at first glance.',
-        exampleOpposite: 'A simple diagram made the concept easy to remember.',
-        usageTip: 'Contrast "complex" (many parts) with "simple" (easy to understand).',
-      ),
-      OppositePair(
-        id: 'pair_006',
-        word: 'Polite',
-        opposite: 'Rude',
-        categoryId: 'daily_life',
-        partOfSpeech: 'adjective',
-        difficulty: WordDifficulty.beginner,
-        exampleWord: 'A polite greeting sets a warm tone for any conversation.',
-        exampleOpposite: 'Interrupting someone mid-sentence can sound rude.',
-        usageTip: 'Helpful for describing both spoken tone and everyday behavior.',
-      ),
-      OppositePair(
-        id: 'pair_007',
-        word: 'Accept',
-        opposite: 'Refuse',
-        categoryId: 'actions',
-        partOfSpeech: 'verb',
-        difficulty: WordDifficulty.beginner,
-        exampleWord: 'She decided to accept the invitation to speak.',
-        exampleOpposite: 'He had to refuse the offer due to travel plans.',
-        usageTip: 'Be careful not to confuse "accept" (receive) with "except" (exclude).',
-      ),
-      OppositePair(
-        id: 'pair_008',
-        word: 'Scarce',
-        opposite: 'Abundant',
-        categoryId: 'descriptors',
-        partOfSpeech: 'adjective',
-        difficulty: WordDifficulty.advanced,
-        exampleWord: 'Fresh water is scarce during a long drought.',
-        exampleOpposite: 'Rainforests support abundant plant and animal life.',
-        usageTip: 'Use "abundant" when something is plentiful in quantity.',
-      ),
-    ];
+    final raw = await _jsonLoader(assetPath);
+    final decoded = jsonDecode(raw) as List<dynamic>;
+    return decoded
+        .map((item) => OppositePair.fromJson(item as Map<String, dynamic>))
+        .toList();
   }
 }

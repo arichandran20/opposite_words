@@ -10,8 +10,27 @@ import 'package:oppora/services/storage_service.dart';
 
 void main() {
   Future<AppState> readyState() async {
+    const sampleJson = '''
+    [
+      {
+        "id": "pair_001",
+        "word": "Generous",
+        "opposite": "Selfish",
+        "categoryId": "emotions",
+        "partOfSpeech": "adjective",
+        "difficulty": "intermediate",
+        "exampleWord": "She was generous with her time.",
+        "exampleOpposite": "He made a selfish choice.",
+        "usageTip": "Use generous for willingness to give."
+      }
+    ]
+    ''';
     final state = AppState(
-      repository: OppositeRepository(dataSource: LocalOppositeDataSource()),
+      repository: OppositeRepository(
+        dataSource: LocalOppositeDataSource(
+          jsonLoader: (_) async => sampleJson,
+        ),
+      ),
       storage: InMemoryStorageService(),
     );
     await state.initialize();
