@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:oppora/core/theme/app_colors.dart';
+import 'package:oppora/core/theme/app_spacing.dart';
+import 'package:oppora/widgets/oppora_card.dart';
 
-/// Reusable placeholder used while Oppora module screens are scaffolded.
+/// Reusable branded placeholder used while Oppora screens are implemented.
 class ModulePlaceholder extends StatelessWidget {
   const ModulePlaceholder({
     super.key,
@@ -15,29 +18,42 @@ class ModulePlaceholder extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final colorScheme = Theme.of(context).colorScheme;
+    final textTheme = Theme.of(context).textTheme;
     return Center(
-      child: Padding(
-        padding: const EdgeInsets.all(24),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Icon(icon, size: 56, color: colorScheme.primary),
-            const SizedBox(height: 16),
-            Text(
-              title,
-              style: Theme.of(context).textTheme.headlineSmall,
-              textAlign: TextAlign.center,
-            ),
-            const SizedBox(height: 8),
-            Text(
-              description,
-              style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                    color: colorScheme.onSurfaceVariant,
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: AppSpacing.maxContentWidth),
+        child: Padding(
+          padding: AppSpacing.screenPadding(context),
+          child: OpporaCard(
+            padding: const EdgeInsets.all(AppSpacing.xxl),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Container(
+                  width: 68,
+                  height: 68,
+                  decoration: const BoxDecoration(
+                    gradient: AppColors.brandGradient,
+                    borderRadius: AppSpacing.borderRadiusLg,
+                    boxShadow: AppSpacing.cardShadow,
                   ),
-              textAlign: TextAlign.center,
+                  child: Icon(icon, size: 34, color: AppColors.white),
+                ),
+                const SizedBox(height: AppSpacing.lg),
+                Text(
+                  title,
+                  style: textTheme.headlineSmall,
+                  textAlign: TextAlign.center,
+                ),
+                const SizedBox(height: AppSpacing.sm),
+                Text(
+                  description,
+                  style: textTheme.bodyMedium,
+                  textAlign: TextAlign.center,
+                ),
+              ],
             ),
-          ],
+          ),
         ),
       ),
     );

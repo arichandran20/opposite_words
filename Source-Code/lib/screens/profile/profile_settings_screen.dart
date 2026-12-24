@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:oppora/services/app_state.dart';
 import 'package:oppora/widgets/module_placeholder.dart';
+import 'package:oppora/widgets/oppora_app_bar.dart';
 
 /// Module 10: User profile and settings.
 class ProfileSettingsScreen extends StatelessWidget {
@@ -10,9 +11,12 @@ class ProfileSettingsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Text('Profile & Settings')),
-      body: const ModulePlaceholder(
+    return const Scaffold(
+      appBar: OpporaAppBar(
+        title: 'Profile & Settings',
+        automaticallyImplyLeading: false,
+      ),
+      body: ModulePlaceholder(
         title: 'Profile & Settings',
         description:
             'Mastery progress, streak, daily goal, theme toggle, and reset option.',

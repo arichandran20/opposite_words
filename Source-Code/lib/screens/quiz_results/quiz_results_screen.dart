@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:oppora/services/app_state.dart';
 import 'package:oppora/widgets/module_placeholder.dart';
+import 'package:oppora/widgets/oppora_app_bar.dart';
 
 /// Module 8: Quiz results.
 class QuizResultsScreen extends StatelessWidget {
@@ -10,9 +11,9 @@ class QuizResultsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Text('Quiz Results')),
-      body: const ModulePlaceholder(
+    return const Scaffold(
+      appBar: OpporaAppBar(title: 'Quiz Results'),
+      body: ModulePlaceholder(
         title: 'Quiz Results',
         description:
             'Score summary, missed words review, and quick retry actions.',

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:oppora/services/app_state.dart';
 import 'package:oppora/widgets/module_placeholder.dart';
+import 'package:oppora/widgets/oppora_app_bar.dart';
 
 /// Module 3: Word search.
 class WordSearchScreen extends StatelessWidget {
@@ -10,9 +11,9 @@ class WordSearchScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Text('Search Words')),
-      body: const ModulePlaceholder(
+    return const Scaffold(
+      appBar: OpporaAppBar(title: 'Search Words'),
+      body: ModulePlaceholder(
         title: 'Word Search',
         description:
             'Search instantly across words, opposites, and example sentences.',

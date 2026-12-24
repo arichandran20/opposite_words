@@ -1,7 +1,7 @@
 /// Application-wide constants for Oppora.
 abstract final class AppConstants {
   static const String appName = 'Oppora';
-  static const String appTagline = 'Learn opposite words with clarity';
+  static const String appTagline = 'Learn Opposites, Expand Your Vocabulary.';
   static const String oppositesAssetPath = 'assets/data/opposites.json';
 
   static const int defaultDailyGoal = 10;

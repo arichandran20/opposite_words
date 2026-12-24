@@ -12,7 +12,7 @@ class UserProgress {
     this.quizHistory = const [],
     this.streakDays = 0,
     this.dailyGoal = AppConstants.defaultDailyGoal,
-    this.themeMode = ThemeMode.system,
+    this.themeMode = ThemeMode.light,
   });
 
   final String learnerName;
@@ -47,7 +47,7 @@ class UserProgress {
   }
 
   factory UserProgress.fromJson(Map<String, dynamic> json) {
-    final themeName = json['themeMode'] as String? ?? ThemeMode.system.name;
+    final themeName = json['themeMode'] as String? ?? ThemeMode.light.name;
     return UserProgress(
       learnerName: json['learnerName'] as String? ?? 'Learner',
       savedIds: (json['savedIds'] as List<dynamic>? ?? const [])
@@ -66,7 +66,7 @@ class UserProgress {
       dailyGoal: json['dailyGoal'] as int? ?? AppConstants.defaultDailyGoal,
       themeMode: ThemeMode.values.firstWhere(
         (mode) => mode.name == themeName,
-        orElse: () => ThemeMode.system,
+        orElse: () => ThemeMode.light,
       ),
     );
   }

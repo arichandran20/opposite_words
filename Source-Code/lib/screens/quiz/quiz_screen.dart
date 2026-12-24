@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:oppora/services/app_state.dart';
 import 'package:oppora/widgets/module_placeholder.dart';
+import 'package:oppora/widgets/oppora_app_bar.dart';
 
 /// Module 7: Multiple-choice quizzes.
 class QuizScreen extends StatelessWidget {
@@ -10,9 +11,9 @@ class QuizScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Text('Multiple-Choice Quiz')),
-      body: const ModulePlaceholder(
+    return const Scaffold(
+      appBar: OpporaAppBar(title: 'Multiple-Choice Quiz'),
+      body: ModulePlaceholder(
         title: 'Multiple-Choice Quiz',
         description:
             'Interactive opposite-word questions with feedback and explanations.',
